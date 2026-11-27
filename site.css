@@ -557,7 +557,7 @@ a, button, input, [data-zoom] { -webkit-tap-highlight-color: transparent; }
 }
 
 /* ---------- Story, Derush, Bout à bout (nov. 2026) ---------- */
-.crop--story { --x: 270; --y: 498; --w: 1800; --h: 862; }
+.crop--story { --x: 270; --y: 486; --w: 1800; --h: 874; }
 .crop--storywin { --x: 270; --y: 0; --w: 2290; --h: 1400; }
 .mode__shot > img { display: block; width: min(100%, 28rem); margin-inline: auto; border-radius: var(--radius-card); outline: 1px solid color-mix(in oklab, var(--mode-c) 55%, transparent); outline-offset: -1px; }
 .panels__text { align-self: center; }
