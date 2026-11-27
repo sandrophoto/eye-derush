@@ -17,7 +17,7 @@
 <link rel="preload" as="image" href="img/frame-rainbow-2400.jpg" imagesrcset="img/frame-rainbow-1200.jpg 1200w, img/frame-rainbow-2400.jpg 2400w" imagesizes="100vw" fetchpriority="high">
 <link href="https://api.fontshare.com/v2/css?f[]=gambetta@300,400&f[]=switzer@400,500&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=32">
+<link rel="stylesheet" href="site.css?v=33">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -54,8 +54,9 @@
             <a class="menu__link" href="#rangement"><span class="menu__label" data-en="Organizing">Rangement</span><span class="menu__desc" data-en="Your files never move">Vos fichiers ne bougent jamais</span></a>
             <a class="menu__link" href="#origine"><span class="menu__label" data-en="Origin">Origine</span><span class="menu__desc" data-en="Always know where a clip comes from">Toujours savoir d’où vient un plan</span></a>
             <a class="menu__link" href="#sections"><span class="menu__label" data-en="Sections">Sections</span><span class="menu__desc" data-en="Keep a passage, not the whole clip">Gardez un passage, pas tout le plan</span></a>
-            <a class="menu__link" href="#resumer"><span class="menu__label" data-en="Summaries">Résumés</span><span class="menu__desc" data-en="A summary, then the recurring subjects">Un résumé, puis les sujets qui reviennent</span></a>
-            <a class="menu__link" href="#mind"><span class="menu__label">Mind</span><span class="menu__desc" data-en="Your ideas, linked to your shots">Vos idées, reliées à vos plans</span></a>
+            <a class="menu__link" href="#derush"><span class="menu__label">Derush</span><span class="menu__desc" data-en="Sort your clips in three steps">Triez vos plans en trois étapes</span></a>
+            <a class="menu__link" href="#boutabout"><span class="menu__label" data-en="Assembly">Bout à bout</span><span class="menu__desc" data-en="A film structure, then a project">Une structure de film, puis un projet</span></a>
+            <a class="menu__link" href="#story"><span class="menu__label">Story</span><span class="menu__desc" data-en="Scratch paper next to your clips">Le brouillon à côté de vos plans</span></a>
             <a class="menu__link" href="#affichage"><span class="menu__label" data-en="Display">Affichage</span><span class="menu__desc" data-en="Show what you need">Affichez ce qui vous sert</span></a>
             <a class="menu__link" href="#correction"><span class="menu__label" data-en="Grading">Étalonnage</span><span class="menu__desc" data-en="Your log footage, already graded">Vos images log, déjà étalonnées</span></a>
           </div>
@@ -159,6 +160,7 @@
 <section class="section memory" id="memoire">
   <div class="container">
     <h2 class="statement" data-split data-en="Your editing software searches one project. Eye Derush remembers everything.">Votre logiciel de montage cherche dans un projet. Eye Derush se souvient de tout.</h2>
+    <p class="lead" data-en="Every shoot you’ve ever done. One memory. Outside any project, usable with the drives unplugged, independent of your editing software, in more than 100 languages.">Tous vos tournages. Une seule mémoire. Hors de tout projet, utilisable disques débranchés, indépendante de votre logiciel de montage, en plus de 100 langues.</p>
   </div>
 </section>
 
@@ -196,33 +198,55 @@
   </div>
 </section>
 
+<section class="section lead-feature" id="trie">
+  <div class="container">
+    <p class="kicker"><b>3</b> <span data-en="Sort">Trier</span></p>
+    <div class="head">
+      <h2 data-split data-en="Your clips sorted, then a film assembled">Vos plans triés, puis un film assemblé</h2>
+      <p class="lead" data-en="Derush sorts your clips by theme or by story, in three guided steps. Assembly proposes the structure of a film from your clips, then turns it into a project of bins, ready to edit.">Derush range vos plans par thèmes ou par histoires, en trois étapes guidées. Bout à bout propose la structure d’un film à partir de vos plans, puis en fait un projet de chutiers, prêt à monter.</p>
+    </div>
+    <div class="pair" data-reveal>
+      <figure class="panel">
+        <img src="img/shot-derush-precis-fr.webp" data-src-en="img/shot-derush-precis-en.webp" width="1080" height="960" loading="lazy"
+          alt="La fenêtre Derush : trois étapes (comment classer, quels plans, devis et lancement), le devis affiché avant tout envoi, puis l’historique." data-en-alt="The Derush window: three steps (how to sort, which clips, quote and launch), the quote shown before anything is sent, then the history.">
+        <figcaption data-en="Derush: three steps, and the price before you start.">Derush : trois étapes, et le prix avant de lancer.</figcaption>
+      </figure>
+      <figure class="panel">
+        <img src="img/shot-boutabout-fr.webp" data-src-en="img/shot-boutabout-en.webp" width="1080" height="930" loading="lazy"
+          alt="La fenêtre Bout à bout : la question sur le futur film, la portée, le devis, puis l’historique." data-en-alt="The Assembly window: the question about the future film, the scope, the quote, then the history.">
+        <figcaption data-en="Assembly: your brief in, a film structure out.">Bout à bout : vos consignes, une structure de film.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section class="section lead-feature" id="construit">
   <div class="container">
-    <p class="kicker"><b>3</b> <span data-en="Build">Construire</span></p>
+    <p class="kicker"><b>4</b> <span data-en="Build">Construire</span></p>
     <div class="head">
-      <h2 data-split data-en="Mind: from your rushes to your film">Mind : de vos rushs à votre film</h2>
-      <p class="lead" data-en="Lay out your ideas on a map, drag your bins and shots onto it, link it all together. Double-click a bin and its shots open right below: put them in the order of the film.">Posez vos idées sur une carte, glissez-y vos chutiers et vos plans, reliez le tout. Double-clic sur un chutier : ses plans s’ouvrent juste en dessous, rangez-les dans l’ordre du film.</p>
+      <h2 data-split data-en="Story: scratch paper next to your clips">Story : le brouillon à côté de vos plans</h2>
+      <p class="lead" data-en="A free canvas with zones, and notes linked to your clips. Several boards as tabs, snapshots to go back to. Story sits under the grid, or fills a second screen.">Un canevas libre avec des zones, et des notes liées à vos plans. Plusieurs planches en onglets, des instantanés pour revenir en arrière. Story se glisse sous la grille, ou occupe un second écran.</p>
     </div>
   </div>
   <figure class="shot shot--bleed" data-reveal>
-    <div class="crop crop--mindgrid">
-      <img src="img/shot-mind-grid-fr.webp" data-src-en="img/shot-mind-grid-en.webp" width="2560" height="1280" loading="lazy"
-        alt="La vue Mind : l’idée du film au centre, et le chutier Sélects ouvert en mini-grille sous sa bulle, ses six plans à ranger." data-en-alt="The Mind view: the film’s idea in the middle, and the Selects bin open as a mini-grid below its bubble, its six shots ready to arrange.">
+    <div class="crop crop--storywin">
+      <img src="img/shot-story-fr.webp" data-src-en="img/shot-story-en.webp" width="2560" height="1400" loading="lazy"
+        alt="La grille de la bibliothèque au-dessus, et dessous Story : trois zones de bulles et de chutiers, une note jaune liée à un plan, trois planches en onglets." data-en-alt="The library grid above, and Story below: three zones of bubbles and bins, a yellow note linked to a clip, three boards as tabs.">
     </div>
-    <figcaption data-en="The Selects bin opened under its bubble: drag a shot to change its place.">Le chutier Sélects ouvert sous sa bulle : glissez un plan pour changer sa place.</figcaption>
+    <figcaption data-en="Grid and Story stacked: three boards as tabs, a note linked to a clip.">Grille et Story l’une sur l’autre : trois planches en onglets, une note liée à un plan.</figcaption>
   </figure>
 </section>
 
 <section class="section lead-feature" id="libre">
   <div class="container">
-    <p class="kicker"><b>4</b> <span data-en="Wherever you are">Où vous voulez</span></p>
+    <p class="kicker"><b>5</b> <span data-en="Wherever you are">Où vous voulez</span></p>
     <div class="head">
       <h2 data-split data-en="On your Mac, offline, then straight to the edit">Sur votre Mac, hors ligne, puis droit au montage</h2>
     </div>
     <dl class="facts facts--3" data-reveal>
       <div>
         <dt data-en="Private or Precise">Privé ou Précis</dt>
-        <dd data-en="Everything on your Mac, free, nothing sent. Or the highest accuracy online, when the project calls for it.">Tout sur votre Mac, gratuit, rien n’est envoyé. Ou la précision maximale en ligne, quand le projet l’exige.</dd>
+        <dd data-en="Chosen tool by tool. Everything on your Mac, free, nothing sent. Or the best quality online, when the project calls for it.">Au choix, outil par outil. Tout sur votre Mac, gratuit, rien n’est envoyé. Ou la meilleure qualité en ligne, quand le projet l’exige.</dd>
       </div>
       <div>
         <dt data-en="Without the drives">Sans les disques</dt>
@@ -238,7 +262,7 @@
 
 <section class="section cost" id="cout">
   <div class="container">
-    <p class="kicker"><b>5</b> <span data-en="Pricing">Tarifs</span></p>
+    <p class="kicker"><b>6</b> <span data-en="Pricing">Tarifs</span></p>
     <div class="head">
       <h2 data-split data-en="The app, and two ways to unlock it all">L’app, et deux façons de tout débloquer</h2>
       <p class="lead" data-en="The core app comes with Private mode: everything is analysed on your Mac, free and unlimited. For the finest analysis, Precise mode runs on credits you buy when you need them, or that arrive every month with a subscription.">L’app de base inclut le mode Privé : tout est analysé sur votre Mac, gratuitement et sans limite. Pour l’analyse la plus fine, le mode Précis fonctionne avec des crédits, achetés quand vous en avez besoin ou reçus chaque mois avec un abonnement.</p>
@@ -259,12 +283,13 @@
             <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f4"><span data-en="Faces recognised on your Mac, never sent">Visages reconnus sur votre Mac, jamais envoyés</span></button><span class="tip__bubble" role="tooltip" id="tip-f4" data-en="Name a person once: their clips come up in a click, and their voice carries their name in the transcript. Nothing leaves your catalogue.">Nommez une personne une fois : ses plans se retrouvent d’un clic, et sa voix porte son nom dans la transcription. Rien ne quitte votre catalogue.</span></span></li>
             <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f5"><span data-en="All your shoots, even with the drives unplugged">Tous vos tournages, même disques débranchés</span></button><span class="tip__bubble" role="tooltip" id="tip-f5" data-en="One catalogue for all your years of rushes. Playback, skimming, sections and ratings work on light previews, without the drives.">Un seul catalogue pour toutes vos années de rushs. Lecture, survol, sections et classement se font sur des aperçus légers, sans les disques.</span></span></li>
             <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f6"><span data-en="Export to Final Cut Pro, Premiere Pro and DaVinci Resolve">Export vers Final Cut Pro, Premiere Pro et DaVinci Resolve</span></button><span class="tip__bubble" role="tooltip" id="tip-f6" data-en="Bins go to the edit with their clips, sections, keywords and subtitles, and bins from Final Cut Pro and Premiere import back: your logging follows wherever you cut.">Vos chutiers partent au montage avec leurs plans, sections, mots-clés et sous-titres, et ceux de Final Cut Pro et Premiere s’importent : votre dérush suit là où vous montez.</span></span></li>
-            <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f37"><span data-en="Mind, from your ideas to your film">Mind, de vos idées à votre film</span></button><span class="tip__bubble" role="tooltip" id="tip-f37" data-en="Lay out your ideas on a mind map, with your bins and shots inside. Double-click a bin to put its shots in order.">Posez vos idées sur une carte mentale, avec vos chutiers et vos plans dedans. Double-cliquez sur un chutier pour mettre ses plans dans l’ordre.</span></span></li>
+            <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-d1"><span data-en="Derush: sort your clips by theme and by story">Derush : vos plans triés par thème et par histoire</span></button><span class="tip__bubble" role="tooltip" id="tip-d1" data-en="Three guided steps, a quote before you start, and each theme or story becomes a bin in a click. It also works in Private mode, on your Mac.">Trois étapes guidées, un devis avant de lancer, et chaque thème ou histoire devient un chutier d’un clic. Existe aussi en mode Privé, sur votre Mac.</span></span></li>
+            <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f37"><span data-en="Story, scratch paper next to your clips">Story, le brouillon à côté de vos plans</span></button><span class="tip__bubble" role="tooltip" id="tip-f37" data-en="A free canvas with zones, bins, clips and notes. Several boards as tabs, snapshots to go back to. Notes become markers in your editor.">Un canevas libre avec des zones, des chutiers, des plans et des notes. Plusieurs planches en onglets, des instantanés pour revenir en arrière. Les notes deviennent des marqueurs dans votre logiciel de montage.</span></span></li>
           </ul>
           <p class="plan__group plan__group--off" data-en="Precise mode, with credits or the subscription">Mode Précis, avec crédits ou abonnement</p>
           <ul class="plan__list">
             <li class="is-off"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f30"><span data-en="The most accurate analysis: descriptions, voices">L’analyse la plus juste : descriptions, voix</span></button><span class="tip__bubble" role="tooltip" id="tip-f30" data-en="A more powerful AI, online, describes each clip in finer detail: what is seen, what is heard, short lines and small text in the picture. For each language, the app picks the most accurate transcription.">Une IA plus puissante, en ligne, décrit chaque plan avec plus de finesse : ce qui se voit, ce qui s’entend, les répliques courtes et les petits textes à l’image. Pour chaque langue, l’app choisit la transcription la plus juste.</span></span><span class="visually-hidden" data-en=" (not included)"> (non compris)</span></li>
-            <li class="is-off"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f31"><span data-en="The finest summaries and themes, per clip and per group">Les résumés et thématiques les plus fins, par plan et par groupe</span></button><span class="tip__bubble" role="tooltip" id="tip-f31" data-en="Summaries and themes also exist in Private mode. In Precise mode they are written by the most capable AI: more faithful, more nuanced.">Résumés et thématiques existent aussi en mode Privé. En Précis, ils sont écrits par l’IA la plus capable : plus fidèles, plus nuancés.</span></span><span class="visually-hidden" data-en=" (not included)"> (non compris)</span></li>
+            <li class="is-off"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f31"><span data-en="Derush at its finest, and Assembly">Derush au plus fin, et Bout à bout</span></button><span class="tip__bubble" role="tooltip" id="tip-f31" data-en="Derush sorts by theme and story; Assembly proposes the structure of a film from your clips, then builds the project. In Precise mode they are written by the most capable AI: more faithful, more nuanced. Assembly requires Precise mode.">Derush range par thème et par histoire ; Bout à bout propose la structure d’un film à partir de vos plans, puis monte le projet. En Précis, ils sont écrits par l’IA la plus capable : plus fidèles, plus nuancés. Bout à bout demande le mode Précis.</span></span><span class="visually-hidden" data-en=" (not included)"> (non compris)</span></li>
             <li class="is-off"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f32"><span data-en="Search by meaning, picture and sound together">Une recherche par le sens, image et son ensemble</span></button><span class="tip__bubble" role="tooltip" id="tip-f32" data-en="Search for an idea rather than an exact word, in picture and sound at once: a precise line, said in a precise setting.">Cherchez une idée plutôt qu’un mot exact, dans l’image et le son à la fois : une phrase précise, dite dans un décor précis.</span></span><span class="visually-hidden" data-en=" (not included)"> (non compris)</span></li>
             <li class="is-off"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f33"><span data-en="Translation into any language, from the original">Traduction dans toutes les langues, depuis l’original</span></button><span class="tip__bubble" role="tooltip" id="tip-f33" data-en="In Precise mode, the translation arrives with the transcript, into the language you choose, always from the original: the most accurate, and fast even on a small Mac.">En Précis, la traduction arrive avec la transcription, dans la langue de votre choix, toujours depuis l’original : le plus juste, et rapide même sur un petit Mac.</span></span><span class="visually-hidden" data-en=" (not included)"> (non compris)</span></li>
             <li class="is-off"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f34"><span data-en="AI built in, with no account to create with an AI provider">Une IA intégrée, sans compte à créer chez un fournisseur d’IA</span></button><span class="tip__bubble" role="tooltip" id="tip-f34" data-en="The AI is already inside Eye Derush. No account to open with an AI provider, no key to set up.">L’IA est déjà dans Eye Derush. Pas de compte à ouvrir chez un fournisseur d’IA, pas de clé à configurer.</span></span><span class="visually-hidden" data-en=" (not included)"> (non compris)</span></li>
@@ -296,12 +321,13 @@
             <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f10"><span data-en="Faces recognised on your Mac, never sent">Visages reconnus sur votre Mac, jamais envoyés</span></button><span class="tip__bubble" role="tooltip" id="tip-f10" data-en="Name a person once: their clips come up in a click, and their voice carries their name in the transcript. Nothing leaves your catalogue.">Nommez une personne une fois : ses plans se retrouvent d’un clic, et sa voix porte son nom dans la transcription. Rien ne quitte votre catalogue.</span></span></li>
             <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f11"><span data-en="All your shoots, even with the drives unplugged">Tous vos tournages, même disques débranchés</span></button><span class="tip__bubble" role="tooltip" id="tip-f11" data-en="One catalogue for all your years of rushes. Playback, skimming, sections and ratings work on light previews, without the drives.">Un seul catalogue pour toutes vos années de rushs. Lecture, survol, sections et classement se font sur des aperçus légers, sans les disques.</span></span></li>
             <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f12"><span data-en="Export to Final Cut Pro, Premiere Pro and DaVinci Resolve">Export vers Final Cut Pro, Premiere Pro et DaVinci Resolve</span></button><span class="tip__bubble" role="tooltip" id="tip-f12" data-en="Bins go to the edit with their clips, sections, keywords and subtitles, and bins from Final Cut Pro and Premiere import back: your logging follows wherever you cut.">Vos chutiers partent au montage avec leurs plans, sections, mots-clés et sous-titres, et ceux de Final Cut Pro et Premiere s’importent : votre dérush suit là où vous montez.</span></span></li>
-            <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f38"><span data-en="Mind, from your ideas to your film">Mind, de vos idées à votre film</span></button><span class="tip__bubble" role="tooltip" id="tip-f38" data-en="Lay out your ideas on a mind map, with your bins and shots inside. Double-click a bin to put its shots in order.">Posez vos idées sur une carte mentale, avec vos chutiers et vos plans dedans. Double-cliquez sur un chutier pour mettre ses plans dans l’ordre.</span></span></li>
+            <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-d2"><span data-en="Derush: sort your clips by theme and by story">Derush : vos plans triés par thème et par histoire</span></button><span class="tip__bubble" role="tooltip" id="tip-d2" data-en="Three guided steps, a quote before you start, and each theme or story becomes a bin in a click. It also works in Private mode, on your Mac.">Trois étapes guidées, un devis avant de lancer, et chaque thème ou histoire devient un chutier d’un clic. Existe aussi en mode Privé, sur votre Mac.</span></span></li>
+            <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f38"><span data-en="Story, scratch paper next to your clips">Story, le brouillon à côté de vos plans</span></button><span class="tip__bubble" role="tooltip" id="tip-f38" data-en="A free canvas with zones, bins, clips and notes. Several boards as tabs, snapshots to go back to. Notes become markers in your editor.">Un canevas libre avec des zones, des chutiers, des plans et des notes. Plusieurs planches en onglets, des instantanés pour revenir en arrière. Les notes deviennent des marqueurs dans votre logiciel de montage.</span></span></li>
           </ul>
           <p class="plan__group" data-en="Precise mode, with credits or the subscription">Mode Précis, avec crédits ou abonnement</p>
           <ul class="plan__list">
             <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f13"><span data-en="The most accurate analysis: descriptions, voices">L’analyse la plus juste : descriptions, voix</span></button><span class="tip__bubble" role="tooltip" id="tip-f13" data-en="A more powerful AI, online, describes each clip in finer detail: what is seen, what is heard, short lines and small text in the picture. For each language, the app picks the most accurate transcription.">Une IA plus puissante, en ligne, décrit chaque plan avec plus de finesse : ce qui se voit, ce qui s’entend, les répliques courtes et les petits textes à l’image. Pour chaque langue, l’app choisit la transcription la plus juste.</span></span></li>
-            <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f14"><span data-en="The finest summaries and themes, per clip and per group">Les résumés et thématiques les plus fins, par plan et par groupe</span></button><span class="tip__bubble" role="tooltip" id="tip-f14" data-en="Summaries and themes also exist in Private mode. In Precise mode they are written by the most capable AI: more faithful, more nuanced.">Résumés et thématiques existent aussi en mode Privé. En Précis, ils sont écrits par l’IA la plus capable : plus fidèles, plus nuancés.</span></span></li>
+            <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f14"><span data-en="Derush at its finest, and Assembly">Derush au plus fin, et Bout à bout</span></button><span class="tip__bubble" role="tooltip" id="tip-f14" data-en="Derush sorts by theme and story; Assembly proposes the structure of a film from your clips, then builds the project. In Precise mode they are written by the most capable AI: more faithful, more nuanced. Assembly requires Precise mode.">Derush range par thème et par histoire ; Bout à bout propose la structure d’un film à partir de vos plans, puis monte le projet. En Précis, ils sont écrits par l’IA la plus capable : plus fidèles, plus nuancés. Bout à bout demande le mode Précis.</span></span></li>
             <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f15"><span data-en="Search by meaning, picture and sound together">Une recherche par le sens, image et son ensemble</span></button><span class="tip__bubble" role="tooltip" id="tip-f15" data-en="Search for an idea rather than an exact word, in picture and sound at once: a precise line, said in a precise setting.">Cherchez une idée plutôt qu’un mot exact, dans l’image et le son à la fois : une phrase précise, dite dans un décor précis.</span></span></li>
             <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f16"><span data-en="Translation into any language, from the original">Traduction dans toutes les langues, depuis l’original</span></button><span class="tip__bubble" role="tooltip" id="tip-f16" data-en="In Precise mode, the translation arrives with the transcript, into the language you choose, always from the original: the most accurate, and fast even on a small Mac.">En Précis, la traduction arrive avec la transcription, dans la langue de votre choix, toujours depuis l’original : le plus juste, et rapide même sur un petit Mac.</span></span></li>
             <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f17"><span data-en="AI built in, with no account to create with an AI provider">Une IA intégrée, sans compte à créer chez un fournisseur d’IA</span></button><span class="tip__bubble" role="tooltip" id="tip-f17" data-en="The AI is already inside Eye Derush. No account to open with an AI provider, no key to set up.">L’IA est déjà dans Eye Derush. Pas de compte à ouvrir chez un fournisseur d’IA, pas de clé à configurer.</span></span></li>
@@ -333,12 +359,13 @@
             <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f21"><span data-en="Faces recognised on your Mac, never sent">Visages reconnus sur votre Mac, jamais envoyés</span></button><span class="tip__bubble" role="tooltip" id="tip-f21" data-en="Name a person once: their clips come up in a click, and their voice carries their name in the transcript. Nothing leaves your catalogue.">Nommez une personne une fois : ses plans se retrouvent d’un clic, et sa voix porte son nom dans la transcription. Rien ne quitte votre catalogue.</span></span></li>
             <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f22"><span data-en="All your shoots, even with the drives unplugged">Tous vos tournages, même disques débranchés</span></button><span class="tip__bubble" role="tooltip" id="tip-f22" data-en="One catalogue for all your years of rushes. Playback, skimming, sections and ratings work on light previews, without the drives.">Un seul catalogue pour toutes vos années de rushs. Lecture, survol, sections et classement se font sur des aperçus légers, sans les disques.</span></span></li>
             <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f23"><span data-en="Export to Final Cut Pro, Premiere Pro and DaVinci Resolve">Export vers Final Cut Pro, Premiere Pro et DaVinci Resolve</span></button><span class="tip__bubble" role="tooltip" id="tip-f23" data-en="Bins go to the edit with their clips, sections, keywords and subtitles, and bins from Final Cut Pro and Premiere import back: your logging follows wherever you cut.">Vos chutiers partent au montage avec leurs plans, sections, mots-clés et sous-titres, et ceux de Final Cut Pro et Premiere s’importent : votre dérush suit là où vous montez.</span></span></li>
-            <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f39"><span data-en="Mind, from your ideas to your film">Mind, de vos idées à votre film</span></button><span class="tip__bubble" role="tooltip" id="tip-f39" data-en="Lay out your ideas on a mind map, with your bins and shots inside. Double-click a bin to put its shots in order.">Posez vos idées sur une carte mentale, avec vos chutiers et vos plans dedans. Double-cliquez sur un chutier pour mettre ses plans dans l’ordre.</span></span></li>
+            <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-d3"><span data-en="Derush: sort your clips by theme and by story">Derush : vos plans triés par thème et par histoire</span></button><span class="tip__bubble" role="tooltip" id="tip-d3" data-en="Three guided steps, a quote before you start, and each theme or story becomes a bin in a click. It also works in Private mode, on your Mac.">Trois étapes guidées, un devis avant de lancer, et chaque thème ou histoire devient un chutier d’un clic. Existe aussi en mode Privé, sur votre Mac.</span></span></li>
+            <li><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f39"><span data-en="Story, scratch paper next to your clips">Story, le brouillon à côté de vos plans</span></button><span class="tip__bubble" role="tooltip" id="tip-f39" data-en="A free canvas with zones, bins, clips and notes. Several boards as tabs, snapshots to go back to. Notes become markers in your editor.">Un canevas libre avec des zones, des chutiers, des plans et des notes. Plusieurs planches en onglets, des instantanés pour revenir en arrière. Les notes deviennent des marqueurs dans votre logiciel de montage.</span></span></li>
           </ul>
           <p class="plan__group" data-en="Precise mode, with credits or the subscription">Mode Précis, avec crédits ou abonnement</p>
           <ul class="plan__list">
             <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f24"><span data-en="The most accurate analysis: descriptions, voices">L’analyse la plus juste : descriptions, voix</span></button><span class="tip__bubble" role="tooltip" id="tip-f24" data-en="A more powerful AI, online, describes each clip in finer detail: what is seen, what is heard, short lines and small text in the picture. For each language, the app picks the most accurate transcription.">Une IA plus puissante, en ligne, décrit chaque plan avec plus de finesse : ce qui se voit, ce qui s’entend, les répliques courtes et les petits textes à l’image. Pour chaque langue, l’app choisit la transcription la plus juste.</span></span></li>
-            <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f25"><span data-en="The finest summaries and themes, per clip and per group">Les résumés et thématiques les plus fins, par plan et par groupe</span></button><span class="tip__bubble" role="tooltip" id="tip-f25" data-en="Summaries and themes also exist in Private mode. In Precise mode they are written by the most capable AI: more faithful, more nuanced.">Résumés et thématiques existent aussi en mode Privé. En Précis, ils sont écrits par l’IA la plus capable : plus fidèles, plus nuancés.</span></span></li>
+            <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f25"><span data-en="Derush at its finest, and Assembly">Derush au plus fin, et Bout à bout</span></button><span class="tip__bubble" role="tooltip" id="tip-f25" data-en="Derush sorts by theme and story; Assembly proposes the structure of a film from your clips, then builds the project. In Precise mode they are written by the most capable AI: more faithful, more nuanced. Assembly requires Precise mode.">Derush range par thème et par histoire ; Bout à bout propose la structure d’un film à partir de vos plans, puis monte le projet. En Précis, ils sont écrits par l’IA la plus capable : plus fidèles, plus nuancés. Bout à bout demande le mode Précis.</span></span></li>
             <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f26"><span data-en="Search by meaning, picture and sound together">Une recherche par le sens, image et son ensemble</span></button><span class="tip__bubble" role="tooltip" id="tip-f26" data-en="Search for an idea rather than an exact word, in picture and sound at once: a precise line, said in a precise setting.">Cherchez une idée plutôt qu’un mot exact, dans l’image et le son à la fois : une phrase précise, dite dans un décor précis.</span></span></li>
             <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f27"><span data-en="Translation into any language, from the original">Traduction dans toutes les langues, depuis l’original</span></button><span class="tip__bubble" role="tooltip" id="tip-f27" data-en="In Precise mode, the translation arrives with the transcript, into the language you choose, always from the original: the most accurate, and fast even on a small Mac.">En Précis, la traduction arrive avec la transcription, dans la langue de votre choix, toujours depuis l’original : le plus juste, et rapide même sur un petit Mac.</span></span></li>
             <li class="is-plus"><span class="tip tip--start"><button class="tip__btn" type="button" aria-describedby="tip-f28"><span data-en="AI built in, with no account to create with an AI provider">Une IA intégrée, sans compte à créer chez un fournisseur d’IA</span></button><span class="tip__bubble" role="tooltip" id="tip-f28" data-en="The AI is already inside Eye Derush. No account to open with an AI provider, no key to set up.">L’IA est déjà dans Eye Derush. Pas de compte à ouvrir chez un fournisseur d’IA, pas de clé à configurer.</span></span></li>
@@ -364,7 +391,7 @@
 <section class="section more-cta" id="details-cta">
   <div class="container more__intro">
     <h2 data-split data-en="Everything else, in detail">Tout le reste, en détail</h2>
-    <p class="lead" data-en="Search, transcript fixes, faces, sections, summaries, grading, formats, what is sent and what is counted: every feature, with its captures.">Recherche, correction du texte, visages, sections, résumés, étalonnage, formats, ce qui est envoyé et ce qui est compté : chaque fonction, avec ses captures.</p>
+    <p class="lead" data-en="Search, transcript fixes, faces, sections, Derush, Assembly, Story, grading, formats, what is sent and what is counted: every feature, with its captures.">Recherche, correction du texte, visages, sections, Derush, Bout à bout, Story, étalonnage, formats, ce qui est envoyé et ce qui est compté : chaque fonction, avec ses captures.</p>
     <button class="btn more__toggle" type="button" aria-expanded="false" aria-controls="details" data-more><span class="more__open" data-en="See every feature">Voir toutes les fonctions</span><span class="more__close" data-en="Hide the details">Masquer les détails</span></button>
   </div>
 </section>
@@ -444,7 +471,7 @@
       </li>
       </ul>
       <figure class="panel" data-reveal>
-        <img src="img/shot-export-fr.webp" data-src-en="img/shot-export-en.webp" width="560" height="780" loading="lazy"
+        <img src="img/shot-export-fr.webp" data-src-en="img/shot-export-en.webp" width="1120" height="1800" loading="lazy"
           alt="La feuille d’export d’un chutier : ce qui part, vers quel logiciel, et comment." data-en-alt="The export sheet for a bin: what goes, to which editor, and how.">
         <figcaption data-en="Exporting a bin: what goes, where to, and how.">L’export d’un chutier : ce qui part, vers où, et comment.</figcaption>
       </figure>
@@ -544,7 +571,7 @@
     <figure class="shot shot--next" data-reveal>
       <div class="crop crop--filterbar">
         <img src="img/shot-filter-fr.webp" data-src-en="img/shot-filter-en.webp" width="2560" height="1400" loading="lazy"
-          alt="Le filtre de bibliothèque : colonnes Date, Caméra, Cadreur et Objectif, la caméra FX6 choisie." data-en-alt="The library filter: Date, Camera, Operator and Lens columns, with the FX6 camera chosen.">
+          alt="Le filtre de bibliothèque ouvert : colonnes Date, Caméra, Cadreur et Objectif, avec le nombre de plans de chaque valeur." data-en-alt="The library filter open: Date, Camera, Operator and Lens columns, with the number of clips for each value.">
       </div>
       <figcaption data-en="The filter: date, camera, operator, lens. One click narrows the library or a search.">Le filtre : date, caméra, cadreur, objectif. Un clic resserre la bibliothèque ou une recherche.</figcaption>
     </figure>
@@ -586,7 +613,7 @@
       <p data-en="From a thumbnail or a result, the clip plays in a panel, subtitles included. The clip window stays one click away.">Depuis une vignette ou un résultat, le plan se lit dans un panneau, sous-titres compris. La fiche reste à un clic.</p>
     </div>
     <figure class="panel" data-reveal>
-      <img src="img/shot-quicklook-fr.webp" data-src-en="img/shot-quicklook-en.webp" width="960" height="680" loading="lazy"
+      <img src="img/shot-quicklook-fr.webp" data-src-en="img/shot-quicklook-en.webp" width="1920" height="1360" loading="lazy"
         alt="Le coup d’œil : le plan lu dans un panneau, avec son sous-titre et sa barre de lecture." data-en-alt="Quick look: the clip playing in a panel, with its subtitle and transport bar.">
     </figure>
   </div>
@@ -672,12 +699,12 @@
     </div>
     <div class="people__grid" data-reveal>
       <figure class="panel">
-        <img src="img/shot-people-check-fr.webp" data-src-en="img/shot-people-check-en.webp" width="860" height="680" loading="lazy"
+        <img src="img/shot-people-check-fr.webp" data-src-en="img/shot-people-check-en.webp" width="1720" height="1360" loading="lazy"
           alt="La fenêtre de validation : deux visages côte à côte et la question « Ces 2 visages sont-ils Herman ? », avec les boutons Oui et Non." data-en-alt="The validation window: two faces side by side and the question “Are these 2 faces Herman?”, with Yes and No buttons.">
         <figcaption data-en="The app asks; you answer yes or no.">L’app pose la question, vous répondez oui ou non.</figcaption>
       </figure>
       <figure class="panel">
-        <img src="img/shot-people-bar-fr.webp" data-src-en="img/shot-people-bar-en.webp" width="270" height="220" loading="lazy"
+        <img src="img/shot-people-bar-fr.webp" data-src-en="img/shot-people-bar-en.webp" width="540" height="2200" loading="lazy"
           alt="La liste des personnages dans la barre latérale, chacun avec son visage et son nombre de plans." data-en-alt="The list of people in the sidebar, each with a face and a clip count.">
         <figcaption data-en="Click a name: only that person’s clips.">Un clic sur un nom : ses plans seulement.</figcaption>
       </figure>
@@ -717,15 +744,16 @@
     <p class="opener__num" aria-hidden="true">03</p>
     <h2 class="opener__title" data-split data-en="Sort and view">Rangez, regardez</h2>
     <div class="opener__side">
-      <p class="opener__lede" data-en="Rate, locate, summarize, map out, grade, without ever touching your files.">Classer, situer, résumer, imaginer, étalonner, sans jamais toucher à vos fichiers.</p>
+      <p class="opener__lede" data-en="Rate, locate, sort, assemble, sketch, grade, without ever touching your files.">Classer, situer, trier, assembler, imaginer, étalonner, sans jamais toucher à vos fichiers.</p>
       <ol class="opener__toc">
       <li><a href="#rangement"><b>03.1</b> <span data-en="Organizing">Rangement</span></a></li>
       <li><a href="#origine"><b>03.2</b> <span data-en="Origin">Origine</span></a></li>
       <li><a href="#sections"><b>03.3</b> <span data-en="Sections">Sections</span></a></li>
-      <li><a href="#resumer"><b>03.4</b> <span data-en="Summaries">Résumés</span></a></li>
-      <li><a href="#mind"><b>03.5</b> <span>Mind</span></a></li>
-      <li><a href="#affichage"><b>03.6</b> <span data-en="Display">Affichage</span></a></li>
-      <li><a href="#correction"><b>03.7</b> <span data-en="Grading">Étalonnage</span></a></li>
+      <li><a href="#derush"><b>03.4</b> <span>Derush</span></a></li>
+      <li><a href="#boutabout"><b>03.5</b> <span data-en="Assembly">Bout à bout</span></a></li>
+      <li><a href="#story"><b>03.6</b> <span>Story</span></a></li>
+      <li><a href="#affichage"><b>03.7</b> <span data-en="Display">Affichage</span></a></li>
+      <li><a href="#correction"><b>03.8</b> <span data-en="Grading">Étalonnage</span></a></li>
       </ol>
     </div>
   </div>
@@ -765,11 +793,11 @@
     <div class="duo marks">
       <div class="duo__text">
         <h3 data-en="Show, hide, or only that">Affichez, masquez, ou rien que ça</h3>
-        <p data-en="Favourites, Seen, Verified, Rejected: each button in the tab bar shows those clips, hides them, or shows only them, in step with the left column. They combine: verified favourites in two clicks.">Favoris, Vu, Vérifié, Rejeté : chaque bouton de la barre des onglets affiche ces plans, les masque, ou n’affiche qu’eux, en accord avec la colonne de gauche. Ils se combinent : les favoris vérifiés, en deux clics.</p>
+        <p data-en="Favorite, Seen, Approved, To Check, Rejected: each button in the tab bar shows those clips, hides them, or shows only them, in step with the left column. They combine: approved favorites in two clicks.">Favori, Vu, Validé, À vérifier, Rejeté : chaque bouton de la barre des onglets affiche ces plans, les masque, ou n’affiche qu’eux, en accord avec la colonne de gauche. Ils se combinent : les favoris validés, en deux clics.</p>
         <p data-en="And to see everything except one person, a bin or a keyword: ⌥-click it in the left column. “All clips except Slavica”.">Et pour tout voir sauf une personne, un chutier ou un mot-clé : ⌥-clic dessus dans la colonne de gauche. « Tous les plans sauf Slavica ».</p>
         <figure class="panel panel--bar marks__bar">
-          <img src="img/shot-marks-bar-fr.webp" data-src-en="img/shot-marks-bar-en.webp" width="200" height="56" loading="lazy"
-            alt="Les quatre boutons : Favoris en « seuls », Vu et Vérifié affichés, Rejeté masqué en bleu barré." data-en-alt="The four buttons: Favourites set to only, Seen and Verified shown, Rejected hidden in struck-through blue.">
+          <img src="img/shot-marks-bar-fr.webp" data-src-en="img/shot-marks-bar-en.webp" width="400" height="112" loading="lazy"
+            alt="Les cinq boutons de marque : Favori allumé en « seul », puis Vu, Validé, À vérifier et Rejeté." data-en-alt="The five rating buttons: Favorite lit as “only”, then Seen, Approved, To Check and Rejected.">
         </figure>
       </div>
       <figure class="shot" data-reveal>
@@ -831,7 +859,7 @@
       <p class="lead" data-en="Drag across a thumbnail to mark a section, then rate it with one key: green to keep, red to drop.">Glissez sur une vignette pour tracer une section, puis classez-la d’une touche : vert pour garder, rouge pour écarter.</p>
     </div>
     <figure class="panel" data-reveal>
-      <img src="img/shot-sections-fr.webp" data-src-en="img/shot-sections-en.webp" width="1560" height="290" loading="lazy"
+      <img src="img/shot-sections-fr.webp" data-src-en="img/shot-sections-en.webp" width="3120" height="580" loading="lazy"
         alt="Quatre vignettes avec leurs sections : bandes vertes pour les passages gardés, cadre rouge pour un passage écarté." data-en-alt="Four thumbnails with their sections: green bands for kept passages, a red frame for a dropped one.">
     </figure>
     <figure class="shot shot--list" data-reveal>
@@ -844,70 +872,107 @@
   </div>
 </section>
 
-<section class="section digest" id="resumer">
+<section class="section digest" id="derush">
   <div class="container">
-    <p class="kicker"><b>03.4</b> <span data-en="Summaries">Résumés</span></p>
+    <p class="kicker"><b>03.4</b> <span>Derush</span></p>
     <div class="head">
-      <h2 data-split data-en="A summary, then the subjects that keep coming back">Un résumé, puis les sujets qui reviennent</h2>
-      <p class="lead" data-en="On a selection of clips, the AI writes what they show and say, then finds the themes, right after the analysis if you wish. Each one becomes a bin in a click, ready to be laid out in Mind.">Sur une sélection de plans, l’IA écrit ce qu’ils montrent et disent, puis repère les thématiques, dans la foulée de l’analyse si vous le voulez. Chacune devient un chutier d’un clic, prêt à être posé dans Mind.</p>
+      <h2 data-split data-en="Derush: sort your clips in three steps">Derush : triez vos plans en trois étapes</h2>
+      <p class="lead" data-en="Choose how to sort, which clips, then launch: the quote shows before anything is sent. Each theme or story becomes a bin in a click.">Choisissez comment classer, quels plans, puis lancez : le devis s’affiche avant tout envoi. Chaque thème ou chaque histoire devient un chutier d’un clic.</p>
     </div>
-    <div class="panels" data-reveal>
+    <div class="pair" data-reveal>
       <figure class="panel">
-        <img src="img/shot-summary-fr.webp" data-src-en="img/shot-summary-en.webp" width="440" height="300" loading="lazy"
-          alt="Le volet Résumés : le résumé de huit plans du tournage." data-en-alt="The Summaries panel: the summary of eight clips from the shoot.">
-        <figcaption data-en="The summary of a selection.">Le résumé d’une sélection.</figcaption>
+        <img src="img/shot-derush-etape1-fr.webp" data-src-en="img/shot-derush-etape1-en.webp" width="1080" height="720" loading="lazy"
+          alt="Derush à l’ouverture : étape 1, comment classer ? avec trois choix : par thème, par histoire, ou par thème et histoire." data-en-alt="Derush on opening: step 1, how to sort? with three choices: by theme, by story, or by theme and story.">
+        <figcaption data-en="Step 1: by theme, by story, or both.">Étape 1 : par thème, par histoire, ou les deux.</figcaption>
       </figure>
       <figure class="panel">
-        <img src="img/shot-themes-fr.webp" data-src-en="img/shot-themes-en.webp" width="440" height="465" loading="lazy"
-          alt="Le volet Résumés : trois thématiques trouvées, chacune avec ses plans et un bouton pour en faire un chutier." data-en-alt="The Summaries panel: three themes found, each with its clips and a button to turn it into a bin.">
-        <figcaption data-en="Three themes, three bins ready to create.">Trois thématiques, trois chutiers prêts à créer.</figcaption>
+        <img src="img/shot-derush-resultat-fr.webp" data-src-en="img/shot-derush-resultat-en.webp" width="1080" height="990" loading="lazy"
+          alt="Le résultat de Derush : trois thèmes et deux histoires, chacun avec ses plans, un bouton pour créer les chutiers et un autre pour proposer une structure." data-en-alt="The Derush result: three themes and two stories, each with its clips, a button to create the bins and another to propose a structure.">
+        <figcaption data-en="Three themes, two stories: six bins ready to create.">Trois thèmes, deux histoires : six chutiers prêts à créer.</figcaption>
       </figure>
     </div>
     <dl class="facts facts--3" data-reveal>
       <div>
-        <dt data-en="Stories and themes">Histoires et thèmes</dt>
-        <dd data-en="The full search reads your rushes twice: once for stories and characters, once for themes. Every theme rests on a line that was really spoken.">La recherche complète lit vos rushs deux fois : une pour les histoires et les personnages, une pour les thèmes. Chaque thème s’appuie sur une phrase réellement dite.</dd>
+        <dt data-en="Themes and stories">Thèmes et histoires</dt>
+        <dd data-en="One pass, two lists: a clip can sit in a theme and in a story. Every theme rests on a line that was really spoken.">Une seule passe, deux listes : un plan peut être dans un thème et dans une histoire. Chaque thème s’appuie sur une phrase réellement dite.</dd>
       </div>
       <div>
-        <dt data-en="Seven summary styles">Sept styles de résumé</dt>
-        <dd data-en="Balanced overview, highlights, interviews, coverage inventory… pick what you need to know.">Vue d’ensemble, temps forts, interviews, inventaire de la couverture… choisissez ce que vous voulez savoir.</dd>
+        <dt data-en="A price before you start">Un prix avant de lancer</dt>
+        <dd data-en="In Precise mode the quote is shown to the cent; in Private mode, a computing time and nothing to pay.">En Précis, le devis est donné au centime ; en Privé, une durée de calcul et rien à payer.</dd>
       </div>
       <div>
-        <dt data-en="On what is ready">Sur ce qui est prêt</dt>
-        <dd data-en="Start on the shots already analysed, without waiting for the rest.">Lancez sur les plans déjà analysés, sans attendre les autres.</dd>
+        <dt data-en="A history, nothing to redo">Un historique, rien à refaire</dt>
+        <dd data-en="Every sort stays in the window’s history: reopen it, create the bins later, without relaunching anything.">Chaque classement reste dans l’historique de la fenêtre : rouvrez-le, créez les chutiers plus tard, sans rien relancer.</dd>
       </div>
     </dl>
   </div>
 </section>
 
-<section class="section mind" id="mind">
+<section class="section digest" id="boutabout">
   <div class="container">
-    <p class="kicker"><b>03.5</b> <span>Mind</span></p>
+    <p class="kicker"><b>03.5</b> <span data-en="Assembly">Bout à bout</span></p>
     <div class="head">
-      <h2 data-split data-en="Lay out your ideas, link them to your shots">Posez vos idées, reliez-les à vos plans</h2>
-      <p class="lead" data-en="A mind map inside the library, the way you prepare a documentary: what you have, what you want, what is missing. Bubbles for the ideas, your bins and shots dragged in, linked with a stroke. Double-click a bin: its shots open right below, ready to be put in order.">Une carte mentale dans la bibliothèque, comme on prépare un documentaire : ce qu’on a, ce qu’on veut, ce qui manque. Des bulles pour les idées, vos chutiers et vos plans glissés dedans, reliés d’un trait. Double-clic sur un chutier : ses plans s’ouvrent juste en dessous, prêts à être mis dans l’ordre.</p>
+      <h2 data-split data-en="Assembly: a film structure, then a project ready to edit">Bout à bout : une structure de film, puis un projet prêt à monter</h2>
+      <p class="lead" data-en="Describe the film you want. The AI reads your clips and proposes parts and moments, with the lines it places in them. Each line is checked against the real transcript, then the project is created as bins.">Décrivez le film que vous voulez. L’IA lit vos plans et propose des parties et des moments, avec les répliques qu’elle y place. Chaque réplique est vérifiée contre la vraie transcription, puis le projet se crée en chutiers.</p>
+    </div>
+    <div class="panels panels--wide" data-reveal>
+      <figure class="panel">
+        <img src="img/shot-boutabout-resultat-fr.webp" data-src-en="img/shot-boutabout-resultat-en.webp" width="1080" height="1500" loading="lazy"
+          alt="Un bout à bout : titre, règle du film, personnage, puis les parties L’aube, La livraison et L’hiver, chaque moment avec son plan et sa réplique ancrée ; projet créé." data-en-alt="An assembly: title, the film’s rule, a character, then the parts Dawn, The delivery and Winter, each moment with its clip and anchored line; project created.">
+        <figcaption data-en="Parts, moments and lines, each tied to a real clip. Project created.">Parties, moments et répliques, chacun relié à un vrai plan. Projet créé.</figcaption>
+      </figure>
+      <div class="panels__text">
+        <dl class="facts facts--1" data-reveal>
+          <div>
+            <dt data-en="Every line anchored">Chaque réplique ancrée</dt>
+            <dd data-en="Green when the line is found in the clip, orange when it needs placing, red when the clip cannot be found.">Verte quand la réplique est retrouvée dans le plan, orange à caler, rouge si le plan est introuvable.</dd>
+          </div>
+          <div>
+            <dt data-en="Margin around each line">Marge autour des répliques</dt>
+            <dd data-en="Tight, normal or wide, chosen before the project is built.">Serré, normal ou large, au choix avant de monter le projet.</dd>
+          </div>
+          <div>
+            <dt data-en="Precise mode, or your own file">Précis, ou votre fichier</dt>
+            <dd data-en="The structure is written in Precise mode, with a quote first. In Private mode you can still import an assembly written elsewhere.">La structure s’écrit en mode Précis, devis d’abord. En Privé, vous pouvez toujours importer un bout à bout écrit ailleurs.</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section mind" id="story">
+  <div class="container">
+    <p class="kicker"><b>03.6</b> <span>Story</span></p>
+    <div class="head">
+      <h2 data-split data-en="Story: lay out your ideas next to your clips">Story : posez vos idées à côté de vos plans</h2>
+      <p class="lead" data-en="Prepare a film like a documentary: what you have, what you want, what is missing. Zones gather bins, clips and people; a note on a clip is written in yellow and stays attached to it. Drag clips in from the grid.">Préparez un film comme un documentaire : ce qu’on a, ce qu’on veut, ce qui manque. Des zones réunissent chutiers, plans et personnes ; une note sur un plan s’écrit sur papier jaune et reste attachée à lui. Glissez-y des plans depuis la grille.</p>
     </div>
   </div>
   <figure class="shot shot--bleed" data-reveal>
-    <div class="crop crop--mind">
-      <img src="img/shot-mind-fr.webp" data-src-en="img/shot-mind-en.webp" width="2560" height="1280" loading="lazy"
-        alt="La vue Mind : l’idée du film au centre, reliée à ce qu’on a (deux chutiers et un plan avec sa vignette), à ce qu’on veut et à ce qui manque." data-en-alt="The Mind view: the film’s idea in the middle, linked to what we have (two bins and a shot with its thumbnail), what we want and what is missing.">
+    <div class="crop crop--story">
+      <img src="img/shot-story-fr.webp" data-src-en="img/shot-story-en.webp" width="2560" height="1400" loading="lazy"
+        alt="Story sous la grille : trois planches en onglets (Film complet, Bande-annonce 30 s, Idées en vrac), trois zones, un plan et sa note jaune." data-en-alt="Story under the grid: three boards as tabs (Full film, 30 s trailer, Loose ideas), three zones, a clip and its yellow note.">
     </div>
-    <figcaption data-en="Two bins and a shot among the ideas.">Deux chutiers et un plan au milieu des idées.</figcaption>
+    <figcaption data-en="Three boards, one per version of the film. Each tab keeps its own canvas.">Trois planches, une par version du film. Chaque onglet garde son canevas.</figcaption>
   </figure>
   <div class="container">
-    <dl class="facts facts--3" data-reveal>
+    <dl class="facts facts--4" data-reveal>
       <div>
-        <dt data-en="Everything links up">Tout se relie</dt>
-        <dd data-en="Draw a stroke from one bubble to another, or into empty space to create a new one already linked.">Tirez un trait d’une bulle vers une autre, ou vers le vide pour en créer une, déjà reliée.</dd>
+        <dt data-en="Boards and snapshots">Planches et instantanés</dt>
+        <dd data-en="A board per idea, as tabs. Take a snapshot, or let the app take them: go back to any of them.">Une planche par idée, en onglets. Prenez un instantané, ou laissez l’app en prendre : revenez à n’importe lequel.</dd>
       </div>
       <div>
-        <dt data-en="Your rushes inside">Vos rushs dedans</dt>
-        <dd data-en="A bin dragged from the left column or a shot from the grid becomes a bubble.">Un chutier glissé depuis la colonne de gauche, ou un plan depuis la grille, devient une bulle.</dd>
+        <dt data-en="Grid and Story">Grille et Story</dt>
+        <dd data-en="One above the other, Story alone, or clips alone. Your choice is remembered.">L’une sur l’autre, Story seule, ou les plans seuls. Votre choix est retenu.</dd>
       </div>
       <div>
-        <dt data-en="Smooth">Fluide</dt>
-        <dd data-en="The wheel zooms, the background moves, zones gather bubbles, and “Align all” tidies up in one click.">La molette zoome, le fond se déplace, des zones réunissent les bulles, et « Tout aligner » range en un clic.</dd>
+        <dt data-en="A second screen">Un second écran</dt>
+        <dd data-en="Story opens in its own window and goes full screen, to sketch on a big screen while you work.">Story s’ouvre dans sa propre fenêtre et passe en plein écran : le brouillon sur grand écran pendant que vous travaillez.</dd>
+      </div>
+      <div>
+        <dt data-en="To the edit">Vers le montage</dt>
+        <dd data-en="Export the zones to Final Cut Pro, Premiere Pro or DaVinci Resolve. Each note becomes a marker on its clip.">Exportez les zones vers Final Cut Pro, Premiere Pro ou DaVinci Resolve. Chaque note devient un marqueur sur son plan.</dd>
       </div>
     </dl>
   </div>
@@ -915,24 +980,24 @@
 
 <section class="section display" id="affichage">
   <div class="container">
-    <p class="kicker"><b>03.6</b> <span data-en="Display">Affichage</span></p>
+    <p class="kicker"><b>03.7</b> <span data-en="Display">Affichage</span></p>
     <div class="head">
       <h2 data-split data-en="Show what you need, hide the rest">Affichez ce qui vous sert, masquez le reste</h2>
       <p class="lead" data-en="Every piece of information on a thumbnail switches on or off in one click: name, analysis badges, shooting details.">Chaque information d’une vignette s’allume ou s’éteint d’un clic : nom, pastilles d’analyse, détails de tournage.</p>
     </div>
     <figure class="panel" data-reveal>
-      <img src="img/shot-display-full-fr.webp" data-src-en="img/shot-display-full-en.webp" width="1560" height="290" loading="lazy"
+      <img src="img/shot-display-full-fr.webp" data-src-en="img/shot-display-full-en.webp" width="3120" height="580" loading="lazy"
         alt="Quatre vignettes avec tout affiché : nom du fichier, pastilles d’analyse, durée, caméra, objectif et codec." data-en-alt="Four thumbnails with everything shown: file name, analysis badges, duration, camera, lens and codec.">
       <figcaption data-en="Everything on: name, analysis badges, duration, camera, lens, codec.">Tout allumé : nom, pastilles d’analyse, durée, caméra, objectif, codec.</figcaption>
     </figure>
     <figure class="panel panel--next" data-reveal>
-      <img src="img/shot-display-bare-fr.webp" data-src-en="img/shot-display-bare-en.webp" width="1560" height="230" loading="lazy"
+      <img src="img/shot-display-bare-fr.webp" data-src-en="img/shot-display-bare-en.webp" width="3120" height="460" loading="lazy"
         alt="Les mêmes vignettes avec tout masqué : l’image seule." data-en-alt="The same thumbnails with everything hidden: the picture alone.">
       <figcaption data-en="Everything off: the picture alone.">Tout éteint : l’image seule.</figcaption>
     </figure>
     <figure class="panel panel--next panel--bar" data-reveal>
-      <img src="img/shot-display-bar-fr.webp" data-src-en="img/shot-display-bar-en.webp" width="1200" height="56" loading="lazy"
-        alt="Les boutons d’affichage de la barre des onglets : favoris, vus, vérifiés, rejetés, nom, pastilles, détails, grille, liste ou Mind, tri, taille des vignettes." data-en-alt="The display buttons in the tab bar: favourites, seen, verified, rejects, name, badges, details, grid, list or Mind, sort, thumbnail size.">
+      <img src="img/shot-display-bar-fr.webp" data-src-en="img/shot-display-bar-en.webp" width="2400" height="112" loading="lazy"
+        alt="Les boutons de la barre des onglets : les cinq marques, le tri (Nom, croissant) et le menu Affichage." data-en-alt="The tab bar buttons: the five rating marks, the sort (Name, ascending) and the Display menu.">
       <figcaption data-en="The buttons that do it, in the tab bar.">Les boutons qui le font, dans la barre des onglets.</figcaption>
     </figure>
     <dl class="facts facts--4" data-reveal>
@@ -958,13 +1023,13 @@
 
 <section class="section grade" id="correction">
   <div class="container">
-    <p class="kicker"><b>03.7</b> <span data-en="Grading">Étalonnage</span></p>
+    <p class="kicker"><b>03.8</b> <span data-en="Grading">Étalonnage</span></p>
     <div class="head">
       <h2 data-split data-en="Your log footage, already graded">Vos images log, déjà étalonnées</h2>
       <p class="lead" data-en="Two LUTs on top of each other, applied on screen only: your files are never modified.">Deux LUT l’une sur l’autre, appliquées à l’écran seulement : vos fichiers ne sont jamais modifiés.</p>
     </div>
     <figure class="panel panel--bar panel--drawer" data-reveal>
-      <img src="img/shot-correction-bar-fr.webp" data-src-en="img/shot-correction-bar-en.webp" width="760" height="56" loading="lazy"
+      <img src="img/shot-correction-bar-fr.webp" data-src-en="img/shot-correction-bar-en.webp" width="1520" height="112" loading="lazy"
         alt="Le tiroir Correction ouvert : Auto, exposition, température, LUT Caméra et LUT Look." data-en-alt="The Correction drawer open: Auto, exposure, temperature, Camera LUT and Look LUT.">
       <figcaption data-en="The Correction drawer: Auto, exposure, temperature, Camera LUT, Look LUT.">Le tiroir Correction : Auto, exposition, température, LUT Caméra, LUT Look.</figcaption>
     </figure>
@@ -1043,8 +1108,8 @@
   <div class="container">
     <p class="kicker"><b>04.1</b> <span data-en="Private · Precise">Privé · Précis</span></p>
     <div class="head">
-      <h2 data-split data-en="Private or Precise, one click at the top right">Privé ou Précis, d’un clic en haut à droite</h2>
-      <p class="lead" data-en="Two ways to analyse your rushes. You choose in the top bar, and the whole app takes the colour of the mode: sage green in Private, terracotta in Precise.">Deux façons d’analyser vos rushs. Vous choisissez dans la barre du haut, et toute l’app prend la couleur du mode : vert sauge en Privé, terre cuite en Précis.</p>
+      <h2 data-split data-en="Private or Precise, tool by tool">Privé ou Précis, outil par outil</h2>
+      <p class="lead" data-en="Two ways to work on your rushes. You choose in the tool itself (Analyze, Derush, Question, Translate), next to the quote it changes. The tool takes the colour of the mode: sage green in Private, terracotta in Precise. The rest of the app keeps its colour.">Deux façons de travailler sur vos rushs. Vous choisissez dans l’outil lui-même (Analyser, Derush, Question, Traduire), à côté du devis qu’il change. L’outil prend la couleur du mode : vert sauge en Privé, terre cuite en Précis. Le reste de l’app garde sa couleur.</p>
     </div>
     <div class="modes__rows">
     <article class="mode mode--prive" data-reveal>
@@ -1060,10 +1125,8 @@
         <p class="mode__why"><b data-en="Choose it for">À choisir pour</b> <span data-en="confidential rushes, big volumes, or editing on the road.">des rushs confidentiels, de gros volumes, ou un montage en déplacement.</span></p>
       </div>
       <figure class="shot mode__shot">
-        <div class="crop crop--mode">
-          <img src="img/shot-grid-prive-fr.webp" data-src-en="img/shot-grid-prive-en.webp" width="2560" height="1400" loading="lazy"
-            alt="La barre du haut en mode Privé : le sélecteur Privé · Précis sur Privé, le bouton Analyser et les accents en vert sauge." data-en-alt="The top bar in Private mode: the Private · Precise switch on Private, the Analyze button and accents in sage green.">
-        </div>
+        <img src="img/shot-derush-prive-fr.webp" data-src-en="img/shot-derush-prive-en.webp" width="1080" height="960" loading="lazy"
+          alt="La fenêtre Derush en mode Privé : le sélecteur Privé · Précis sur Privé, le devis en durée de calcul, les accents en vert sauge." data-en-alt="The Derush window in Private mode: the Private · Precise switch on Private, the quote as a computing time, accents in sage green.">
       </figure>
     </article>
     <article class="mode mode--precis" data-reveal>
@@ -1079,14 +1142,12 @@
         <p class="mode__why"><b data-en="Choose it for">À choisir pour</b> <span data-en="a demanding project, hard-to-hear voices, or finding an idea rather than a word.">un projet exigeant, des voix difficiles, ou pour trouver une idée plutôt qu’un mot.</span></p>
       </div>
       <figure class="shot mode__shot">
-        <div class="crop crop--mode">
-          <img src="img/shot-grid-fr.webp" data-src-en="img/shot-grid-en.webp" width="2560" height="1400" loading="lazy"
-            alt="La même fenêtre en mode Précis : le sélecteur sur Précis, le bouton Analyser et les accents en terre cuite." data-en-alt="The same window in Precise mode: the switch on Precise, the Analyze button and accents in terracotta.">
-        </div>
+        <img src="img/shot-derush-precis-fr.webp" data-src-en="img/shot-derush-precis-en.webp" width="1080" height="960" loading="lazy"
+          alt="La même fenêtre en mode Précis : le sélecteur sur Précis, le devis en dollars, les accents en terre cuite." data-en-alt="The same window in Precise mode: the switch on Precise, the quote in dollars, accents in terracotta.">
       </figure>
     </article>
     </div>
-    <p class="modes__note" data-en="Each analysis keeps the mode it was requested with, and the tasks window shows it in its colour. You can switch at any time: nothing already analysed is lost.">Chaque analyse garde le mode avec lequel elle a été demandée, et la fenêtre des tâches l’indique dans sa couleur. Vous pouvez changer à tout moment : rien de ce qui est déjà analysé n’est perdu.</p>
+    <p class="modes__note" data-en="Each job keeps the mode it was requested with, and the tasks window shows it in its colour. You can switch at any time: nothing already analysed is lost. Assembly writes in Precise mode only.">Chaque travail garde le mode avec lequel il a été demandé, et la fenêtre des tâches l’indique dans sa couleur. Vous pouvez changer à tout moment : rien de ce qui est déjà analysé n’est perdu. Bout à bout n’écrit qu’en mode Précis.</p>
   </div>
 </section>
 
@@ -1129,17 +1190,17 @@
     <div class="duo duo--sheets">
       <div class="duo__text">
         <h3 data-en="You know before you start">Vous savez avant de lancer</h3>
-        <p data-en="Dialogue, visuals, themes: three blocks, one switch each. Before anything starts, the app gives a computing time in Private, a price in Precise. A notification tells you when it is done.">Dialogues, visuel, thèmes : trois blocs, un interrupteur chacun. Avant de lancer, l’app donne un temps de calcul en Privé, un prix en Précis. Une notification vous prévient quand c’est fini.</p>
+        <p data-en="Dialogue and visuals: two blocks, one switch each. Before anything starts, the app gives a computing time in Private, a price in Precise. A notification tells you when it is done.">Dialogues, visuel : deux blocs, un interrupteur chacun. Avant de lancer, l’app donne un temps de calcul en Privé, un prix en Précis. Une notification vous prévient quand c’est fini. Avant de lancer, l’app donne un temps de calcul en Privé, un prix en Précis. Une notification vous prévient quand c’est fini.</p>
       </div>
       <div class="pair" data-reveal>
         <figure class="panel">
-          <img src="img/shot-analyse-prive-fr.webp" data-src-en="img/shot-analyse-prive-en.webp" width="460" height="605" loading="lazy"
-            alt="La fenêtre Analyser en mode Privé : blocs Dialogues, Visuel et Trouver les thèmes, estimation d’environ 4 minutes, rien n’est payé ni envoyé." data-en-alt="The Analyze window in Private mode: Dialogue, Visual and Find themes blocks, an estimate of about 4 minutes, nothing paid or sent.">
+          <img src="img/shot-analyse-prive-fr.webp" data-src-en="img/shot-analyse-prive-en.webp" width="1040" height="1302" loading="lazy"
+            alt="La fenêtre Analyser en mode Privé : blocs Dialogues et Visuel, estimation d’environ 4 minutes, gratuit, rien n’est envoyé." data-en-alt="The Analyze window in Private mode: Dialogue and Visual blocks, an estimate of about 4 minutes, free, nothing sent.">
           <figcaption data-en="Private: a time, nothing to pay.">Privé : une durée, rien à payer.</figcaption>
         </figure>
         <figure class="panel">
-          <img src="img/shot-analyse-precis-fr.webp" data-src-en="img/shot-analyse-precis-en.webp" width="460" height="605" loading="lazy"
-            alt="La fenêtre Analyser en mode Précis : blocs Dialogues, Visuel et Trouver les thèmes, estimation à 0,11 dollar pour 8 vidéos." data-en-alt="The Analyze window in Precise mode: Dialogue, Visual and Find themes blocks, an estimate of 0.11 dollars for 8 videos.">
+          <img src="img/shot-analyse-precis-fr.webp" data-src-en="img/shot-analyse-precis-en.webp" width="1040" height="1310" loading="lazy"
+            alt="La fenêtre Analyser en mode Précis : blocs Dialogues et Visuel, estimation à 0,11 dollar pour 8 plans." data-en-alt="The Analyze window in Precise mode: Dialogue and Visual blocks, an estimate of 0.11 dollars for 8 clips.">
           <figcaption data-en="Precise: a price, to the cent.">Précis : un prix, au centime.</figcaption>
         </figure>
       </div>

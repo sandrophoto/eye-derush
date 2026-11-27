@@ -129,7 +129,7 @@ h2 { font: 300 var(--text-section)/1.02 var(--font-display); letter-spacing: var
 .crop--cards { --x: 271; --y: 58; --w: 1000; --h: 660; }
 .crop--previews { --x: 1700; --y: 55; --w: 860; --h: 600; }
 .crop--speech { --x: 2020; --y: 40; --w: 540; --h: 265; }
-.crop--filterbar { --x: 271; --y: 58; --w: 1970; --h: 250; }
+.crop--filterbar { --x: 271; --y: 104; --w: 1970; --h: 214; }
 .crop--person { --x: 271; --y: 58; --w: 1480; --h: 400; }
 .crop--structure { --x: 0; --y: 0; --w: 2560; --h: 700; }
 .crop--mind { --x: 400; --y: 150; --w: 2160; --h: 980; }
@@ -555,3 +555,17 @@ a, button, input, [data-zoom] { -webkit-tap-highlight-color: transparent; }
   .hero__playhead span.is-running, .progress { animation: none; }
   .btn, .query, .lang, .nav, .hero__pause, .menu__btn, .menu__panel, .menu__link, .seg__btn { transition: none; }
 }
+
+/* ---------- Story, Derush, Bout à bout (nov. 2026) ---------- */
+.crop--story { --x: 270; --y: 498; --w: 1800; --h: 862; }
+.crop--storywin { --x: 270; --y: 0; --w: 2290; --h: 1400; }
+.mode__shot > img { display: block; width: min(100%, 28rem); margin-inline: auto; border-radius: var(--radius-card); outline: 1px solid color-mix(in oklab, var(--mode-c) 55%, transparent); outline-offset: -1px; }
+.panels__text { align-self: center; }
+@media (max-width: 760px) {
+  .crop--story { --x: 760; --y: 480; --w: 1040; --h: 880; }
+  .crop--storywin { --x: 270; --y: 0; --w: 1600; --h: 1400; }
+}
+
+.panels--wide { grid-template-columns: repeat(2, minmax(0, 560px)); }
+.pair > .panel { align-self: start; }
+@media (max-width: 760px) { .panels--wide { grid-template-columns: none; } }
