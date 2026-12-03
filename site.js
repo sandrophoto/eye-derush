@@ -261,9 +261,21 @@
   });
   // Sur un écran étroit, le bouton Menu ouvre la même liste en plein écran.
   const burger = document.querySelector('[data-menu-toggle]');
-  const setSheet = (open) => { nav.classList.toggle('is-menu', open); burger.setAttribute('aria-expanded', String(open)); };
+  const sheet = document.querySelector('[data-msheet]');
+  const setSheet = (open) => {
+    nav.classList.toggle('is-menu', open);
+    burger.setAttribute('aria-expanded', String(open));
+    if (open && matchMedia('(max-width: 40rem)').matches) sheet.querySelector('a').focus({ preventScroll: true });
+  };
   burger.addEventListener('click', () => setSheet(!nav.classList.contains('is-menu')));
-  document.querySelector('[data-menu]').addEventListener('click', (event) => { if (event.target.closest('a')) { closeAll(); setSheet(false); } });
+  document.querySelectorAll('[data-menu], [data-msheet]').forEach((box) => box.addEventListener('click', (event) => { if (event.target.closest('a')) { closeAll(); setSheet(false); } }));
+  // Feuille mobile : Tab tourne entre le bouton et la feuille, jamais derrière.
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Tab' || !nav.classList.contains('is-menu') || !matchMedia('(max-width: 40rem)').matches) return;
+    const stops = [burger, ...sheet.querySelectorAll('a')], i = stops.indexOf(document.activeElement);
+    const next = event.shiftKey ? (i <= 0 ? stops.length - 1 : i - 1) : (i === stops.length - 1 ? 0 : i + 1);
+    if (i === -1 || (event.shiftKey && i === 0) || (!event.shiftKey && i === stops.length - 1)) { event.preventDefault(); stops[i === -1 ? 0 : next].focus(); }
+  });
   document.addEventListener('click', (event) => { if (!event.target.closest('[data-menu]')) closeAll(); });
   // Info-bulles : un toucher ouvre (Safari ne donne pas le focus aux boutons), un toucher ailleurs ferme.
   document.addEventListener('click', (event) => {
