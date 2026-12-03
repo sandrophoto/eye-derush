@@ -17,7 +17,7 @@
 <link rel="preload" as="image" href="img/frame-rainbow-2400.jpg" imagesrcset="img/frame-rainbow-1200.jpg 1200w, img/frame-rainbow-2400.jpg 2400w" imagesizes="100vw" fetchpriority="high">
 <link href="https://api.fontshare.com/v2/css?f[]=gambetta@300,400&f[]=switzer@400,500&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=34">
+<link rel="stylesheet" href="site.css?v=35">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -43,10 +43,9 @@
           </div>
           <div class="menu__col">
             <p class="menu__group"><b>02</b> <span data-en="Find">Retrouver</span></p>
-            <a class="menu__link" href="#langues"><span class="menu__label" data-en="Languages">Langues</span><span class="menu__desc" data-en="Transcribed in more than 100 languages">Transcrit dans plus de 100 langues</span></a>
-            <a class="menu__link" href="#chercher"><span class="menu__label" data-en="Search">Recherche</span><span class="menu__desc" data-en="Speech, pictures, or both">Paroles, images, ou les deux</span></a>
+            <a class="menu__link" href="#transcription"><span class="menu__label" data-en="Languages">Langues</span><span class="menu__desc" data-en="Transcribed in more than 100 languages">Transcrit dans plus de 100 langues</span></a>
+            <a class="menu__link" href="#recherche"><span class="menu__label" data-en="Search">Recherche</span><span class="menu__desc" data-en="Speech, pictures, or both">Paroles, images, ou les deux</span></a>
             <a class="menu__link" href="#fiche"><span class="menu__label" data-en="Clip view">Fiche du plan</span><span class="menu__desc" data-en="Click a sentence, the clip opens there">Cliquez une phrase, le plan s’ouvre là</span></a>
-            <a class="menu__link" href="#corriger"><span class="menu__label" data-en="Transcript fixes">Correction du texte</span><span class="menu__desc" data-en="Edit, resync, change who speaks">Modifiez, resynchronisez, changez qui parle</span></a>
             <a class="menu__link" href="#personnages"><span class="menu__label" data-en="Faces">Visages</span><span class="menu__desc" data-en="Find anyone by their face">Retrouvez qui vous voulez par son visage</span></a>
           </div>
           <div class="menu__col">
@@ -157,6 +156,144 @@
   </div>
 </section>
 
+<section class="feat feat--search" id="recherche">
+  <div class="container feat__text">
+    <p class="kicker"><b>1</b> <span data-en="Search">Recherche</span></p>
+    <h2 class="feat__title" data-split data-en="A word, a picture, the right moment">Un mot, une image, le bon moment</h2>
+    <div class="feat__side">
+      <p class="lead" data-en="Search what is seen, what is said, or both. The AI understands the context of every shot and opens the moment to the second, even with the drives unplugged.">Cherchez ce qui se voit, ce qui se dit, ou les deux. L’IA comprend le contexte de chaque plan et ouvre le moment à la seconde près, même disques débranchés.</p>
+      <ul class="feat__points">
+        <li><b data-en="Pictures">Les images</b> <span data-en="are described: find a shot by what it shows.">sont décrites : on retrouve un plan par ce qu’il montre.</span></li>
+        <li><b data-en="Dialogue">Le dialogue</b> <span data-en="is searched whatever the accents or capitals, translations included.">se cherche sans souci d’accents ni de majuscules, traductions comprises.</span></li>
+        <li><b data-en="By meaning">Par le sens</b> <span data-en="in Precise mode, the AI finds a passage that says the same thing in other words.">en mode Précis, l’IA retrouve un passage qui dit la même chose avec d’autres mots.</span></li>
+      </ul>
+    </div>
+  </div>
+  <figure class="feat__shot" data-reveal style="--pos:30% top">
+    <img src="img/shot-search-fr.webp" data-src-en="img/shot-search-en.webp" width="2560" height="1400" loading="lazy"
+        alt="Eye Derush après la recherche « hélicoptère » : huit moments, paroles et images mêlées, chacun avec son minutage." data-en-alt="Eye Derush after searching “helicopter”: eight moments, speech and pictures together, each with its timecode.">
+    <figcaption class="container" data-en="What is seen and what is said, in the same results: searching “helicopter”.">Ce qui se voit et ce qui se dit, dans les mêmes résultats : recherche « hélicoptère ».</figcaption>
+  </figure>
+  <figure class="feat__shot feat__shot--next" data-reveal style="--pos:30% top">
+    <img src="img/shot-search-dialogue-fr.webp" data-src-en="img/shot-search-dialogue-en.webp" width="2560" height="1400" loading="lazy"
+        alt="Eye Derush après une recherche dans le dialogue : les répliques trouvées, chacune avec son minutage." data-en-alt="Eye Derush after a dialogue search: the lines found, each with its timecode.">
+    <figcaption class="container" data-en="In the dialogue: the line found, and the clip opens at that moment.">Dans le dialogue : la réplique trouvée, et le plan s’ouvre à ce moment-là.</figcaption>
+  </figure>
+</section>
+
+<section class="feat feat--translate" id="transcription">
+  <div class="container feat__text">
+    <p class="kicker"><b>2</b> <span data-en="Transcript and translation">Transcription et traduction</span></p>
+    <h2 class="feat__title" data-split data-en="Over 100 languages, in yours">Plus de 100 langues, dans la vôtre</h2>
+    <div class="feat__side">
+      <p class="lead" data-en="Every word is transcribed in its own language, then translated into the app’s. The original stays one click away, and every line can be fixed.">Chaque parole est transcrite dans sa langue, puis traduite dans celle de l’app. L’original reste à un clic, et chaque ligne se corrige.</p>
+      <ul class="feat__points">
+        <li><b data-en="Who speaks">Qui parle</b> <span data-en="each voice gets its own name in the transcript.">chaque voix a son nom dans la transcription.</span></li>
+        <li><b data-en="Always from the original">Toujours depuis l’original</b> <span data-en="never a translation of a translation.">jamais une traduction de traduction.</span></li>
+        <li><b data-en="Searchable">Cherchable</b> <span data-en="a French word finds the Slovenian sentence that means it.">un mot français retrouve la phrase slovène qui le dit.</span></li>
+      </ul>
+    </div>
+  </div>
+  <figure class="feat__shot" data-reveal style="--pos:62% top">
+    <img src="img/shot-translation-fr.webp" data-src-en="img/shot-translation-en.webp" width="2560" height="1400" loading="lazy"
+        alt="La fiche d’un plan tourné en slovène : sous-titre et transcription traduits, chaque réplique avec le nom de qui parle." data-en-alt="A clip shot in Slovenian: subtitle and transcript translated, each line with the name of who is speaking.">
+    <figcaption class="container" data-en="A shot filmed in Slovenian: subtitles and transcript in your language.">Un plan tourné en slovène : sous-titres et transcription dans votre langue.</figcaption>
+  </figure>
+  <div class="container feat__more" data-reveal>
+    <div class="feat__more-head">
+      <h3 data-en="The original, one click away. Fixes in two moves.">L’original à un clic. Des corrections en deux gestes.</h3>
+      <p data-en="Double-click a line, fix the word, press Return: the app offers to replace it everywhere else, resyncs the line and redoes its translations. Corrected lines are marked, and the search follows.">Double-clic sur une ligne, corrigez le mot, Entrée : l’app propose de le remplacer partout ailleurs, resynchronise la ligne et refait ses traductions. Les lignes corrigées sont marquées, et la recherche suit.</p>
+    </div>
+    <div class="feat__strip">
+      <figure class="shot">
+        <div class="crop crop--speech">
+          <img src="img/shot-original-fr.webp" data-src-en="img/shot-original-en.webp" width="2560" height="1400" loading="lazy"
+        alt="La transcription d’un plan en slovène, telle qu’elle est dite." data-en-alt="The transcript of a clip in Slovenian, as it is spoken.">
+        </div>
+        <figcaption data-en="The original, in Slovenian.">L’original, en slovène.</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="crop crop--speech">
+          <img src="img/shot-edit-fr.webp" data-src-en="img/shot-edit-en.webp" width="2560" height="1400" loading="lazy"
+        alt="Une ligne de la transcription ouverte en correction, avec les touches utiles en dessous." data-en-alt="A transcript line open for editing, with the useful keys below.">
+        </div>
+        <figcaption data-en="1. The line opens where you double-click.">1. La ligne s’ouvre là où vous double-cliquez.</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="crop crop--speech">
+          <img src="img/shot-replace-fr.webp" data-src-en="img/shot-replace-en.webp" width="2560" height="1400" loading="lazy"
+        alt="Après la correction, un bandeau propose de remplacer le même mot dans le reste du plan." data-en-alt="After the fix, a banner offers to replace the same word in the rest of the clip.">
+        </div>
+        <figcaption data-en="2. One click replaces the same word elsewhere.">2. Un clic remplace le même mot ailleurs.</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="crop crop--speech">
+          <img src="img/shot-edited-fr.webp" data-src-en="img/shot-edited-en.webp" width="2560" height="1400" loading="lazy"
+        alt="Les lignes corrigées portent la mention corrigé." data-en-alt="Corrected lines carry a corrected mark.">
+        </div>
+        <figcaption data-en="3. Corrected lines are marked.">3. Les lignes corrigées sont marquées.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="feat feat--people" id="personnages">
+  <div class="container feat__text">
+    <p class="kicker"><b>3</b> <span data-en="People">Personnages</span></p>
+    <h2 class="feat__title" data-split data-en="One face, all their clips">Un visage, tous ses plans</h2>
+    <div class="feat__side">
+      <p class="lead" data-en="The app groups the faces on your Mac. You give a name once: it finds every clip that person is in, and you validate its suggestions with a yes or a no.">L’app regroupe les visages sur votre Mac. Vous donnez un nom une fois : elle retrouve tous les plans où la personne apparaît, et vous validez ses suggestions d’un oui ou d’un non.</p>
+      <ul class="feat__points">
+        <li><b data-en="On your Mac only">Sur votre Mac seulement</b> <span data-en="faces, face prints and names are never sent.">visages, empreintes et noms ne partent pas.</span></li>
+        <li><b data-en="Voices too">Les voix aussi</b> <span data-en="a named person also names the speaker in the transcript.">une personne nommée donne son nom à la voix dans la transcription.</span></li>
+        <li><b data-en="With a bin">Avec un chutier</b> <span data-en="⌘-click a person: their clips in the chosen bin.">⌘-clic sur une personne : ses plans dans le chutier choisi.</span></li>
+      </ul>
+    </div>
+  </div>
+  <figure class="feat__shot" data-reveal style="--pos:left top">
+    <img src="img/shot-people-fr.webp" data-src-en="img/shot-people-en.webp" width="2560" height="1400" loading="lazy"
+        alt="La bibliothèque réduite aux trois plans où Slavica apparaît, son nom choisi dans la barre latérale." data-en-alt="The library narrowed to the three clips Slavica appears in, her name chosen in the sidebar.">
+    <figcaption class="container" data-en="Slavica chosen: the three clips she appears in.">Slavica choisie : les trois plans où elle apparaît.</figcaption>
+  </figure>
+  <div class="container feat__duo" data-reveal>
+    <figure class="panel">
+      <img src="img/shot-people-check-fr.webp" data-src-en="img/shot-people-check-en.webp" width="1720" height="1360" loading="lazy"
+        alt="La fenêtre de validation : deux visages côte à côte et la question « Ces 2 visages sont-ils Herman ? », avec les boutons Oui et Non." data-en-alt="The validation window: two faces side by side and the question “Are these 2 faces Herman?”, with Yes and No buttons.">
+      <figcaption data-en="The app asks; you answer yes or no.">L’app pose la question, vous répondez oui ou non.</figcaption>
+    </figure>
+    <figure class="panel panel--tall">
+      <img src="img/shot-people-bar-fr.webp" data-src-en="img/shot-people-bar-en.webp" width="540" height="2200" loading="lazy"
+        alt="La liste des personnages dans la barre latérale, chacun avec son visage et son nombre de plans." data-en-alt="The list of people in the sidebar, each with a face and a clip count.">
+      <figcaption data-en="Click a name: only that person’s clips.">Un clic sur un nom : ses plans seulement.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="feat feat--story" id="story">
+  <div class="container feat__text">
+    <p class="kicker"><b>4</b> <span data-en="Story">Story</span></p>
+    <h2 class="feat__title" data-split data-en="Lay out your rushes visually">Organisez vos rushs à l’œil</h2>
+    <div class="feat__side">
+      <p class="lead" data-en="A free canvas next to the grid: coloured zones gather bins, clips and people, notes stay attached to their clips, links connect the ideas.">Un canevas libre à côté de la grille : des zones de couleur réunissent chutiers, plans et personnes, des notes restent attachées à leurs plans, des liens relient les idées.</p>
+      <ul class="feat__points">
+        <li><b data-en="Boards">Des planches</b> <span data-en="as tabs, with snapshots to go back to.">en onglets, avec des instantanés pour revenir en arrière.</span></li>
+        <li><b data-en="Wherever you want">Où vous voulez</b> <span data-en="under the grid or on a second screen, your choice is remembered.">sous la grille ou sur un second écran, votre choix est retenu.</span></li>
+        <li><b data-en="To the edit">Vers le montage</b> <span data-en="zones exported to Final Cut Pro, Premiere Pro or DaVinci Resolve; each note becomes a marker.">zones exportées vers Final Cut Pro, Premiere Pro ou DaVinci Resolve ; chaque note devient un marqueur.</span></li>
+      </ul>
+    </div>
+  </div>
+  <figure class="feat__shot" data-reveal style="--pos:30% bottom">
+    <img src="img/shot-story-fr.webp" data-src-en="img/shot-story-en.webp" width="2560" height="1400" loading="lazy"
+        alt="La grille de la bibliothèque au-dessus, et dessous Story : trois zones de bulles et de chutiers, une note jaune liée à un plan, trois planches en onglets." data-en-alt="The library grid above, and Story below: three zones of bubbles and bins, a yellow note linked to a clip, three boards as tabs.">
+    <figcaption class="container" data-en="Grid and Story stacked: three boards as tabs, a note linked to a clip.">Grille et Story l’une sur l’autre : trois planches en onglets, une note liée à un plan.</figcaption>
+  </figure>
+  <figure class="feat__shot feat__shot--next" data-reveal style="--pos:30% center">
+    <img src="img/shot-story-zones-fr.webp" data-src-en="img/shot-story-zones-en.webp" width="2560" height="1400" loading="lazy"
+        alt="Story en grand : des zones de couleur réunissant des plans, des notes et des liens entre elles." data-en-alt="Story full size: coloured zones gathering clips, with notes and links between them.">
+    <figcaption class="container" data-en="Coloured zones: what you have, what you want, what is missing.">Les zones de couleur : ce qu’on a, ce qu’on veut, ce qui manque.</figcaption>
+  </figure>
+</section>
+
 <section class="section memory" id="memoire">
   <div class="container">
     <h2 class="statement" data-split data-en="Your editing software searches one project. Eye Derush remembers everything.">Votre logiciel de montage cherche dans un projet. Eye Derush se souvient de tout.</h2>
@@ -164,43 +301,9 @@
   </div>
 </section>
 
-<section class="section lead-feature" id="comprend">
-  <div class="container">
-    <p class="kicker"><b>1</b> <span data-en="Understand">Comprendre</span></p>
-    <div class="head">
-      <h2 data-split data-en="It listens to and watches every shot">Il écoute et regarde chacun de vos plans</h2>
-      <p class="lead" data-en="Every word is transcribed in its own language, more than 100 to choose from, then translated into yours. Every voice and every face gets a name. Every picture is described.">Chaque parole est transcrite dans sa langue, plus de 100 au choix, puis traduite dans la vôtre. Chaque voix et chaque visage reçoivent un nom. Chaque image est décrite.</p>
-    </div>
-  </div>
-  <figure class="shot shot--bleed" data-reveal>
-    <div class="crop crop--clip">
-      <img src="img/shot-translation-fr.webp" data-src-en="img/shot-translation-en.webp" width="2560" height="1400" loading="lazy"
-        alt="La fiche d’un plan tourné en slovène : sous-titre et transcription traduits, chaque réplique avec le nom de qui parle." data-en-alt="A clip shot in Slovenian: subtitle and transcript translated, each line with the name of who is speaking.">
-    </div>
-    <figcaption data-en="A shot filmed in Slovenian: subtitles and transcript in your language.">Un plan tourné en slovène : sous-titres et transcription dans votre langue.</figcaption>
-  </figure>
-</section>
-
-<section class="section lead-feature" id="trouve">
-  <div class="container">
-    <p class="kicker"><b>2</b> <span data-en="Find">Retrouver</span></p>
-    <div class="head">
-      <h2 data-split data-en="A line, a picture: found to the second">Une phrase, une image : retrouvée à la seconde</h2>
-      <p class="lead" data-en="Type what you are looking for. Eye Derush searches the words and the pictures of all your shoots, even with the drives unplugged, and opens the clip at the right moment.">Tapez ce que vous cherchez. Eye Derush fouille les paroles et les images de tous vos tournages, même disques débranchés, et ouvre le plan au bon moment.</p>
-    </div>
-    <figure class="shot" data-reveal>
-      <div class="crop crop--results">
-        <img src="img/shot-search-fr.webp" data-src-en="img/shot-search-en.webp" width="2560" height="1400" loading="lazy"
-          alt="Eye Derush après la recherche « hélicoptère » : huit moments, paroles et images mêlées, chacun avec son minutage." data-en-alt="Eye Derush after searching “helicopter”: eight moments, speech and pictures together, each with its timecode.">
-      </div>
-      <figcaption data-en="Searching “helicopter”: what is said, and what is filmed.">Recherche « hélicoptère » : ce qui est dit, et ce qui est filmé.</figcaption>
-    </figure>
-  </div>
-</section>
-
 <section class="section lead-feature" id="trie">
   <div class="container">
-    <p class="kicker"><b>3</b> <span data-en="Sort">Trier</span></p>
+    <p class="kicker"><b>5</b> <span data-en="Sort">Trier</span></p>
     <div class="head">
       <h2 data-split data-en="Your clips sorted, then a film assembled">Vos plans triés, puis un film assemblé</h2>
       <p class="lead" data-en="Derush sorts your clips by theme or by story, in three guided steps. Assembly proposes the structure of a film from your clips, then turns it into a project of bins, ready to edit.">Derush range vos plans par thèmes ou par histoires, en trois étapes guidées. Bout à bout propose la structure d’un film à partir de vos plans, puis en fait un projet de chutiers, prêt à monter.</p>
@@ -220,26 +323,9 @@
   </div>
 </section>
 
-<section class="section lead-feature" id="construit">
-  <div class="container">
-    <p class="kicker"><b>4</b> <span data-en="Build">Construire</span></p>
-    <div class="head">
-      <h2 data-split data-en="Story: scratch paper next to your clips">Story : le brouillon à côté de vos plans</h2>
-      <p class="lead" data-en="A free canvas with zones, and notes linked to your clips. Several boards as tabs, snapshots to go back to. Story sits under the grid, or fills a second screen.">Un canevas libre avec des zones, et des notes liées à vos plans. Plusieurs planches en onglets, des instantanés pour revenir en arrière. Story se glisse sous la grille, ou occupe un second écran.</p>
-    </div>
-  </div>
-  <figure class="shot shot--bleed" data-reveal>
-    <div class="crop crop--storywin">
-      <img src="img/shot-story-fr.webp" data-src-en="img/shot-story-en.webp" width="2560" height="1400" loading="lazy"
-        alt="La grille de la bibliothèque au-dessus, et dessous Story : trois zones de bulles et de chutiers, une note jaune liée à un plan, trois planches en onglets." data-en-alt="The library grid above, and Story below: three zones of bubbles and bins, a yellow note linked to a clip, three boards as tabs.">
-    </div>
-    <figcaption data-en="Grid and Story stacked: three boards as tabs, a note linked to a clip.">Grille et Story l’une sur l’autre : trois planches en onglets, une note liée à un plan.</figcaption>
-  </figure>
-</section>
-
 <section class="section lead-feature" id="libre">
   <div class="container">
-    <p class="kicker"><b>5</b> <span data-en="Wherever you are">Où vous voulez</span></p>
+    <p class="kicker"><b>6</b> <span data-en="Wherever you are">Où vous voulez</span></p>
     <div class="head">
       <h2 data-split data-en="On your Mac, offline, then straight to the edit">Sur votre Mac, hors ligne, puis droit au montage</h2>
     </div>
@@ -262,7 +348,7 @@
 
 <section class="section cost" id="cout">
   <div class="container">
-    <p class="kicker"><b>6</b> <span data-en="Pricing">Tarifs</span></p>
+    <p class="kicker"><b>7</b> <span data-en="Pricing">Tarifs</span></p>
     <div class="head">
       <h2 data-split data-en="The app, and two ways to unlock it all">L’app, et deux façons de tout débloquer</h2>
       <p class="lead" data-en="The core app comes with Private mode: everything is analysed on your Mac, free and unlimited. For the finest analysis, Precise mode runs on credits you buy when you need them, or that arrive every month with a subscription.">L’app de base inclut le mode Privé : tout est analysé sur votre Mac, gratuitement et sans limite. Pour l’analyse la plus fine, le mode Précis fonctionne avec des crédits, achetés quand vous en avez besoin ou reçus chaque mois avec un abonnement.</p>
@@ -492,109 +578,15 @@
     <div class="opener__side">
       <p class="opener__lede" data-en="A word, a picture, a face, in any language.">Une parole, une image, un visage, dans n’importe quelle langue.</p>
       <ol class="opener__toc">
-      <li><a href="#langues"><b>02.1</b> <span data-en="Languages">Langues</span></a></li>
-      <li><a href="#chercher"><b>02.2</b> <span data-en="Search">Recherche</span></a></li>
-      <li><a href="#fiche"><b>02.3</b> <span data-en="Clip view">Fiche du plan</span></a></li>
-      <li><a href="#corriger"><b>02.4</b> <span data-en="Transcript fixes">Correction du texte</span></a></li>
-      <li><a href="#personnages"><b>02.5</b> <span data-en="Faces">Visages</span></a></li>
+      <li><a href="#fiche"><b>02.1</b> <span data-en="Clip view">Fiche du plan</span></a></li>
       </ol>
     </div>
   </div>
 </header>
 
-<section class="section langs" id="langues">
-  <div class="container langs__grid">
-    <p class="kicker"><b>02.1</b> <span data-en="Languages">Langues</span></p>
-    <p class="langs__figure" aria-hidden="true">100+</p>
-    <div class="langs__text">
-      <h2 data-split data-en="Transcribed in more than 100 languages">Transcrit dans plus de 100 langues</h2>
-      <p class="lead" data-en="A rush in Slovenian, Japanese or Portuguese becomes text you can search, then a translation into the language you choose.">Un rush en slovène, en japonais ou en portugais devient un texte qui se cherche, puis une traduction dans la langue de votre choix.</p>
-      <dl class="facts facts--1" data-reveal>
-        <div>
-          <dt data-en="Who speaks">Qui parle</dt>
-          <dd data-en="Each voice gets its own name in the transcript.">Chaque voix a son nom dans la transcription.</dd>
-        </div>
-        <div>
-          <dt data-en="Always from the original">Toujours depuis l’original</dt>
-          <dd data-en="Each translation starts from the spoken language, never from another translation. In Precise mode, it arrives with the transcript.">Chaque traduction part de la langue parlée, jamais d’une autre traduction. En mode Précis, elle arrive avec la transcription.</dd>
-        </div>
-        <div>
-          <dt data-en="Translated subtitles">Sous-titres traduits</dt>
-          <dd data-en="Shown on the player and sent to the edit with the clips.">Affichés sur le lecteur et envoyés au montage avec les plans.</dd>
-        </div>
-        <div>
-          <dt data-en="Searchable translations">Traductions cherchables</dt>
-          <dd data-en="A French word finds the Slovenian sentence that means it.">Un mot français retrouve la phrase slovène qui le dit.</dd>
-        </div>
-      </dl>
-    </div>
-    <div class="pair pair--wide" data-reveal>
-      <figure class="shot">
-        <div class="crop crop--speech">
-          <img src="img/shot-original-fr.webp" data-src-en="img/shot-original-en.webp" width="2560" height="1400" loading="lazy"
-          alt="La transcription d’un plan en slovène, telle qu’elle est dite." data-en-alt="The transcript of a clip in Slovenian, as it is spoken.">
-        </div>
-        <figcaption data-en="The original, in Slovenian.">L’original, en slovène.</figcaption>
-      </figure>
-      <figure class="shot">
-        <div class="crop crop--speech">
-          <img src="img/shot-translation-fr.webp" data-src-en="img/shot-translation-en.webp" width="2560" height="1400" loading="lazy"
-          alt="La même transcription traduite en français, ligne par ligne." data-en-alt="The same transcript translated, line by line.">
-        </div>
-        <figcaption data-en="Its translation, line by line.">Sa traduction, ligne par ligne.</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="section search" id="chercher">
-  <div class="container">
-    <p class="kicker"><b>02.2</b> <span data-en="Search">Recherche</span></p>
-    <div class="head">
-      <h2 data-split data-en="Speech and pictures, in the same results. Or not: your choice.">Paroles et images, dans les mêmes résultats. Ou pas, c’est au choix.</h2>
-      <p class="lead" data-en="An AI-powered search that understands the context of every shot. Search the speech, the pictures, or both at once. Each result opens to the second.">Une recherche propulsée par l’IA, qui comprend le contexte de chaque plan. Cherchez dans les paroles, dans les images, ou dans les deux à la fois. Chaque résultat s’ouvre à la seconde près.</p>
-    </div>
-    <figure class="shot" data-reveal>
-      <div class="crop crop--results">
-        <img src="img/shot-search-fr.webp" data-src-en="img/shot-search-en.webp" width="2560" height="1400" loading="lazy"
-          alt="Eye Derush après la recherche « hélicoptère » : neuf moments, paroles et images mêlées, chacun avec son minutage." data-en-alt="Eye Derush after searching “helicopter”: nine moments, speech and pictures together, each with its timecode.">
-      </div>
-      <figcaption data-en="Searching “helicopter”, without a filter: what is said, and what is filmed.">Recherche « hélicoptère », sans filtre : ce qui est dit, et ce qui est filmé.</figcaption>
-    </figure>
-    <figure class="shot shot--next" data-reveal>
-      <div class="crop crop--results">
-        <img src="img/shot-search-filter-fr.webp" data-src-en="img/shot-search-filter-en.webp" width="2560" height="1400" loading="lazy"
-          alt="La même recherche avec un filtre sur la caméra : quatre moments au lieu de huit." data-en-alt="The same search with a camera filter: four moments instead of eight.">
-      </div>
-      <figcaption data-en="The same search, filtered on one camera: 4 moments instead of 8.">La même recherche, filtrée sur une caméra : 4 moments au lieu de 8.</figcaption>
-    </figure>
-    <figure class="shot shot--next" data-reveal>
-      <div class="crop crop--filterbar">
-        <img src="img/shot-filter-fr.webp" data-src-en="img/shot-filter-en.webp" width="2560" height="1400" loading="lazy"
-          alt="Le filtre de bibliothèque : colonnes Date, Caméra, Cadreur et Objectif, la caméra FX6 choisie ; la grille se resserre sur ses 8 plans." data-en-alt="The library filter: Date, Camera, Operator and Lens columns, with the FX6 camera chosen; the grid narrows to its 8 clips.">
-      </div>
-      <figcaption data-en="The filter: date, camera, operator, lens. One click narrows the library or a search.">Le filtre : date, caméra, cadreur, objectif. Un clic resserre la bibliothèque ou une recherche.</figcaption>
-    </figure>
-    <dl class="facts facts--3" data-reveal>
-      <div>
-        <dt data-en="By words">Par les mots</dt>
-        <dd data-en="In the transcript and its translations, whatever the accents or capitals.">Dans la transcription et ses traductions, sans souci d’accents ni de majuscules.</dd>
-      </div>
-      <div>
-        <dt data-en="By meaning">Par le sens</dt>
-        <dd data-en="In Precise mode, the AI finds a passage that says the same thing in other words.">En mode Précis, l’IA retrouve un passage qui dit la même chose avec d’autres mots.</dd>
-      </div>
-      <div>
-        <dt data-en="More like this">Plus comme ça</dt>
-        <dd data-en="Right-click a result to bring up the closest passages.">Un clic droit sur un résultat ramène les passages les plus proches.</dd>
-      </div>
-    </dl>
-  </div>
-</section>
-
 <section class="section clip" id="fiche">
   <div class="container">
-    <p class="kicker"><b>02.3</b> <span data-en="Clip view">Fiche du plan</span></p>
+    <p class="kicker"><b>02.1</b> <span data-en="Clip view">Fiche du plan</span></p>
     <div class="head">
       <h2 data-split data-en="Click a sentence, the clip opens there">Cliquez une phrase, le plan s’ouvre là</h2>
       <p class="lead" data-en="The transcript follows playback, names who is speaking, and lets you fix a word or mark a section.">La transcription suit la lecture, nomme qui parle, et se corrige ou se découpe en sections.</p>
@@ -647,92 +639,6 @@
   </div>
 </section>
 
-<section class="section fix" id="corriger">
-  <div class="container fix__grid">
-    <p class="kicker"><b>02.4</b> <span data-en="Transcript fixes">Correction du texte</span></p>
-    <div class="fix__text">
-      <h2 data-split data-en="Fix the transcript in two moves">Corrigez la transcription en deux gestes</h2>
-      <p class="lead" data-en="Double-click a line, fix the word, press Return. The app offers to replace it everywhere else.">Double-clic sur une ligne, corrigez le mot, Entrée. L’app propose de le remplacer partout ailleurs.</p>
-      <dl class="facts facts--1" data-reveal>
-        <div>
-          <dt data-en="Resynced">Resynchronisé</dt>
-          <dd data-en="A changed line is resynced to the picture; its linked subtitle takes the corrected text, and its translations are redone.">Une ligne modifiée se resynchronise sur l’image ; le sous-titre lié reprend le texte corrigé, et ses traductions sont refaites.</dd>
-        </div>
-        <div>
-          <dt data-en="Who speaks">Qui parle</dt>
-          <dd data-en="A line given to the wrong voice? Pick the right person for it. Redo the transcription and the names you gave the voices are kept.">Une ligne attribuée à la mauvaise voix ? Choisissez le bon personnage. Refaites la transcription : les noms donnés aux voix sont gardés.</dd>
-        </div>
-      </dl>
-    </div>
-    <div class="fix__shots" data-reveal>
-      <figure class="shot">
-        <div class="crop crop--speech">
-          <img src="img/shot-edit-fr.webp" data-src-en="img/shot-edit-en.webp" width="2560" height="1400" loading="lazy"
-          alt="Une ligne de la transcription ouverte en correction, avec les touches utiles en dessous." data-en-alt="A transcript line open for editing, with the useful keys below.">
-        </div>
-        <figcaption data-en="1. The line opens where you double-click.">1. La ligne s’ouvre là où vous double-cliquez.</figcaption>
-      </figure>
-      <figure class="shot">
-        <div class="crop crop--speech">
-          <img src="img/shot-replace-fr.webp" data-src-en="img/shot-replace-en.webp" width="2560" height="1400" loading="lazy"
-          alt="Après la correction, un bandeau propose de remplacer le même mot dans le reste du plan." data-en-alt="After the fix, a banner offers to replace the same word in the rest of the clip.">
-        </div>
-        <figcaption data-en="2. One click replaces the same word in the other lines.">2. Un clic remplace le même mot dans les autres lignes.</figcaption>
-      </figure>
-      <figure class="shot">
-        <div class="crop crop--speech">
-          <img src="img/shot-edited-fr.webp" data-src-en="img/shot-edited-en.webp" width="2560" height="1400" loading="lazy"
-          alt="Les lignes corrigées portent la mention corrigé." data-en-alt="Corrected lines carry a corrected mark.">
-        </div>
-        <figcaption data-en="The corrected lines are marked, and the search follows.">Les lignes corrigées sont marquées, et la recherche suit.</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="section people" id="personnages">
-  <div class="container">
-    <p class="kicker"><b>02.5</b> <span data-en="Faces">Visages</span></p>
-    <div class="head">
-      <h2 data-split data-en="Find anyone by their face">Retrouvez qui vous voulez par son visage</h2>
-      <p class="lead" data-en="The app groups the faces on your Mac. You give a name once; it finds every clip that person is in.">L’app regroupe les visages sur votre Mac. Vous donnez un nom une fois, elle retrouve tous les plans où la personne apparaît.</p>
-    </div>
-    <div class="people__grid" data-reveal>
-      <figure class="panel">
-        <img src="img/shot-people-check-fr.webp" data-src-en="img/shot-people-check-en.webp" width="1720" height="1360" loading="lazy"
-          alt="La fenêtre de validation : deux visages côte à côte et la question « Ces 2 visages sont-ils Herman ? », avec les boutons Oui et Non." data-en-alt="The validation window: two faces side by side and the question “Are these 2 faces Herman?”, with Yes and No buttons.">
-        <figcaption data-en="The app asks; you answer yes or no.">L’app pose la question, vous répondez oui ou non.</figcaption>
-      </figure>
-      <figure class="panel">
-        <img src="img/shot-people-bar-fr.webp" data-src-en="img/shot-people-bar-en.webp" width="540" height="2200" loading="lazy"
-          alt="La liste des personnages dans la barre latérale, chacun avec son visage et son nombre de plans." data-en-alt="The list of people in the sidebar, each with a face and a clip count.">
-        <figcaption data-en="Click a name: only that person’s clips.">Un clic sur un nom : ses plans seulement.</figcaption>
-      </figure>
-    </div>
-    <figure class="shot shot--next" data-reveal>
-      <div class="crop crop--person">
-        <img src="img/shot-people-fr.webp" data-src-en="img/shot-people-en.webp" width="2560" height="1400" loading="lazy"
-          alt="La bibliothèque réduite aux trois plans où Slavica apparaît, son nom choisi dans la barre latérale." data-en-alt="The library narrowed to the three clips Slavica appears in, her name chosen in the sidebar.">
-      </div>
-      <figcaption data-en="Slavica chosen: the three clips she appears in.">Slavica choisie : les trois plans où elle apparaît.</figcaption>
-    </figure>
-    <dl class="facts facts--3" data-reveal>
-      <div>
-        <dt data-en="On your Mac only">Sur votre Mac seulement</dt>
-        <dd data-en="Faces, face prints and names stay in your catalogue. Nothing is sent.">Visages, empreintes et noms restent dans votre catalogue. Rien n’est envoyé.</dd>
-      </div>
-      <div>
-        <dt data-en="Voices too">Les voix aussi</dt>
-        <dd data-en="A named person also names the speaker in the transcript.">Une personne nommée donne aussi son nom à la voix dans la transcription.</dd>
-      </div>
-      <div>
-        <dt data-en="Cross with a bin">À croiser avec un chutier</dt>
-        <dd data-en="⌘-click a person while a bin is chosen: their clips in that bin.">⌘-clic sur une personne, un chutier choisi : ses plans dans ce chutier.</dd>
-      </div>
-    </dl>
-  </div>
-</section>
-
 </div>
 
 <div class="chapter" id="ranger">
@@ -751,9 +657,8 @@
       <li><a href="#sections"><b>03.3</b> <span data-en="Sections">Sections</span></a></li>
       <li><a href="#derush"><b>03.4</b> <span>Derush</span></a></li>
       <li><a href="#boutabout"><b>03.5</b> <span data-en="Assembly">Bout à bout</span></a></li>
-      <li><a href="#story"><b>03.6</b> <span>Story</span></a></li>
-      <li><a href="#affichage"><b>03.7</b> <span data-en="Display">Affichage</span></a></li>
-      <li><a href="#correction"><b>03.8</b> <span data-en="Grading">Étalonnage</span></a></li>
+      <li><a href="#affichage"><b>03.6</b> <span data-en="Display">Affichage</span></a></li>
+      <li><a href="#correction"><b>03.7</b> <span data-en="Grading">Étalonnage</span></a></li>
       </ol>
     </div>
   </div>
@@ -941,46 +846,9 @@
   </div>
 </section>
 
-<section class="section mind" id="story">
-  <div class="container">
-    <p class="kicker"><b>03.6</b> <span>Story</span></p>
-    <div class="head">
-      <h2 data-split data-en="Story: lay out your ideas next to your clips">Story : posez vos idées à côté de vos plans</h2>
-      <p class="lead" data-en="Prepare a film like a documentary: what you have, what you want, what is missing. Zones gather bins, clips and people; a note on a clip is written in yellow and stays attached to it. Drag clips in from the grid.">Préparez un film comme un documentaire : ce qu’on a, ce qu’on veut, ce qui manque. Des zones réunissent chutiers, plans et personnes ; une note sur un plan s’écrit sur papier jaune et reste attachée à lui. Glissez-y des plans depuis la grille.</p>
-    </div>
-  </div>
-  <figure class="shot shot--bleed" data-reveal>
-    <div class="crop crop--story">
-      <img src="img/shot-story-fr.webp" data-src-en="img/shot-story-en.webp" width="2560" height="1400" loading="lazy"
-        alt="Story sous la grille : trois planches en onglets (Film complet, Bande-annonce 30 s, Idées en vrac), trois zones, un plan et sa note jaune." data-en-alt="Story under the grid: three boards as tabs (Full film, 30 s trailer, Loose ideas), three zones, a clip and its yellow note.">
-    </div>
-    <figcaption data-en="Three boards, one per version of the film. Each tab keeps its own canvas.">Trois planches, une par version du film. Chaque onglet garde son canevas.</figcaption>
-  </figure>
-  <div class="container">
-    <dl class="facts facts--4" data-reveal>
-      <div>
-        <dt data-en="Boards and snapshots">Planches et instantanés</dt>
-        <dd data-en="A board per idea, as tabs. Take a snapshot, or let the app take them: go back to any of them.">Une planche par idée, en onglets. Prenez un instantané, ou laissez l’app en prendre : revenez à n’importe lequel.</dd>
-      </div>
-      <div>
-        <dt data-en="Grid and Story">Grille et Story</dt>
-        <dd data-en="One above the other, Story alone, or clips alone. Your choice is remembered.">L’une sur l’autre, Story seule, ou les plans seuls. Votre choix est retenu.</dd>
-      </div>
-      <div>
-        <dt data-en="A second screen">Un second écran</dt>
-        <dd data-en="Story opens in its own window and goes full screen, to sketch on a big screen while you work.">Story s’ouvre dans sa propre fenêtre et passe en plein écran : le brouillon sur grand écran pendant que vous travaillez.</dd>
-      </div>
-      <div>
-        <dt data-en="To the edit">Vers le montage</dt>
-        <dd data-en="Export the zones to Final Cut Pro, Premiere Pro or DaVinci Resolve. Each note becomes a marker on its clip.">Exportez les zones vers Final Cut Pro, Premiere Pro ou DaVinci Resolve. Chaque note devient un marqueur sur son plan.</dd>
-      </div>
-    </dl>
-  </div>
-</section>
-
 <section class="section display" id="affichage">
   <div class="container">
-    <p class="kicker"><b>03.7</b> <span data-en="Display">Affichage</span></p>
+    <p class="kicker"><b>03.6</b> <span data-en="Display">Affichage</span></p>
     <div class="head">
       <h2 data-split data-en="Show what you need, hide the rest">Affichez ce qui vous sert, masquez le reste</h2>
       <p class="lead" data-en="Every piece of information on a thumbnail switches on or off in one click: name, analysis badges, shooting details.">Chaque information d’une vignette s’allume ou s’éteint d’un clic : nom, pastilles d’analyse, détails de tournage.</p>
@@ -1023,7 +891,7 @@
 
 <section class="section grade" id="correction">
   <div class="container">
-    <p class="kicker"><b>03.8</b> <span data-en="Grading">Étalonnage</span></p>
+    <p class="kicker"><b>03.7</b> <span data-en="Grading">Étalonnage</span></p>
     <div class="head">
       <h2 data-split data-en="Your log footage, already graded">Vos images log, déjà étalonnées</h2>
       <p class="lead" data-en="Two LUTs on top of each other, applied on screen only: your files are never modified.">Deux LUT l’une sur l’autre, appliquées à l’écran seulement : vos fichiers ne sont jamais modifiés.</p>

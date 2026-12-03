@@ -190,7 +190,7 @@
     zoomImg.style.height = `${height}px`;
     zoom.scrollLeft = (parseFloat(getComputedStyle(target).getPropertyValue('--x')) || 0) * (height / img.naturalHeight);
   };
-  document.querySelectorAll('.crop, .panel > img').forEach((el) => {
+  document.querySelectorAll('.crop, .panel > img, .feat__shot img').forEach((el) => {
     el.dataset.zoom = '';
     el.tabIndex = 0;
     el.setAttribute('role', 'button');
