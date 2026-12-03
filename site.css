@@ -587,3 +587,54 @@ a, button, input, [data-zoom] { -webkit-tap-highlight-color: transparent; }
   .js .feat__shot img { transform: scale(1.05); transition: transform 1600ms var(--ease-out); }
   .js .feat__shot.is-in img { transform: none; }
 }
+
+/* ---------- Mobile : moins de texte, des icônes, plus visuel (déc. 2026). Rien ne change au-dessus de 40rem. ---------- */
+.m-only { display: none; }
+.ic { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 40rem) {
+  .m-only { display: block; }
+  .d-only, .hero__lede, .feat__side > .lead, .feat__points, .feat figcaption, .lead-feature figcaption, .feat__more, .head > .lead, .memory .lead, .plan__for, .plan__features, .more__intro .lead, #details .lead, #details .opener__lede, #details .opener__toc { display: none !important; }
+
+  /* Pastilles : une icône aux couleurs des rayures du clap, deux ou trois mots. */
+  .chips { display: flex; gap: var(--space-sm); margin: 0 calc(-1 * var(--gutter)); padding: 0 var(--gutter) var(--space-2xs); list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-width: none; overscroll-behavior-x: contain; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip { flex: 1 0 auto; min-width: 6.5rem; max-width: 9rem; display: grid; align-content: space-between; justify-items: start; gap: var(--space-md); padding: var(--space-md); border: 1px solid color-mix(in oklab, var(--c) 30%, transparent); border-radius: var(--radius-card); background: color-mix(in oklab, var(--c) 11%, var(--color-paper-2)); color: var(--color-ink); font-size: var(--text-sm); font-weight: 500; line-height: 1.2; text-decoration: none; scroll-snap-align: start; }
+  .chip .ic { width: 28px; height: 28px; color: var(--c); }
+  .chips--grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; margin: 0; padding: 0; width: 100%; }
+  .chips--grid .chip { min-width: 0; max-width: none; padding: var(--space-sm); gap: var(--space-sm); font-size: var(--text-xs); }
+  .chips--grid .chip .ic { width: 24px; height: 24px; }
+  .chip:active { transform: scale(0.97); }
+  .feat__side { gap: var(--space-md); }
+  .feat__title.m-only { max-width: none; }
+  .head .chips { margin-top: var(--space-lg); }
+  .lead-feature .chips { margin-top: var(--space-lg); }
+  .more__intro { gap: var(--space-lg); }
+
+  /* En-tête : trois repères, Mac, hors ligne, bientôt. */
+  .m-note { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin: 0; padding: 0; list-style: none; }
+  .m-note li { display: inline-flex; align-items: center; gap: var(--space-xs); padding: var(--space-2xs) var(--space-sm) var(--space-2xs) var(--space-xs); border: 1px solid var(--color-edge); border-radius: var(--radius-pill); background: var(--color-glass); font-size: var(--text-xs); }
+  .m-note .ic { width: 18px; height: 18px; }
+  .m-note li:nth-child(1) .ic { color: #2F7BFF; }
+  .m-note li:nth-child(2) .ic { color: #14C8B4; }
+  .m-note li:nth-child(3) .ic { color: #FFB020; }
+
+  /* Un bouton collé en bas : l'inscription, à un toucher. */
+  .mcta { position: fixed; z-index: var(--z-sticky); left: var(--gutter); right: var(--gutter); bottom: max(var(--space-md), env(safe-area-inset-bottom)); display: flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 48px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font-weight: 500; text-decoration: none; box-shadow: 0 10px 30px oklch(0% 0 0 / 0.45); }
+  .mcta .ic { width: 20px; height: 20px; }
+  .js .mcta { opacity: 0; visibility: hidden; transform: translateY(16px); transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out), visibility 0s var(--dur-long); }
+  .js .mcta.is-on { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+  html:has(.nav.is-menu) .mcta { display: none; }
+  .foot { padding-bottom: calc(var(--space-2xl) + 48px); }
+  .plan__foot { padding-top: var(--space-md); }
+}
+@media (max-width: 40rem) and (prefers-reduced-motion: no-preference) {
+  .js .chip { opacity: 0; translate: 0 14px; transition: opacity var(--dur-long) var(--ease-out), translate var(--dur-long) var(--ease-out); }
+  .js .chips.is-in .chip { opacity: 1; translate: none; }
+  .js .chip:nth-child(2) { transition-delay: 70ms; }
+  .js .chip:nth-child(3) { transition-delay: 140ms; }
+  .js .chip:nth-child(4) { transition-delay: 210ms; }
+  .js .chip:nth-child(n+5) { transition-delay: 280ms; }
+}
+@media (max-width: 40rem) and (prefers-reduced-motion: reduce) {
+  .js .mcta { transition: none; }
+}

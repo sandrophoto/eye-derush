@@ -320,6 +320,18 @@
   }), { rootMargin: '0px 0px -15% 0px' });
   if (!still) document.querySelectorAll('.stats dd').forEach((el) => count.observe(el));
 
+  // ----- Mobile : le bouton d'inscription collé en bas apparaît après l'en-tête, et s'efface devant le formulaire. -----
+  const mcta = document.querySelector('[data-mcta]');
+  if (mcta) {
+    const seen = new Set();
+    const watch = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => { entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target); });
+      mcta.classList.toggle('is-on', seen.size === 0 && scrollY > 100);
+    });
+    document.querySelectorAll('.hero, .close').forEach((el) => watch.observe(el));
+    addEventListener('scroll', () => mcta.classList.toggle('is-on', seen.size === 0 && scrollY > 100), { passive: true });
+  }
+
   // ----- Ouverture de la page : le titre, puis le reste (voir site.css). -----
   setTimeout(() => {   // un minuteur, pas requestAnimationFrame : il passe aussi dans un onglet ouvert en arrière-plan
     root.classList.add('is-ready');
