@@ -576,7 +576,8 @@ a, button, input, [data-zoom] { -webkit-tap-highlight-color: transparent; }
 }
 @media (max-width: 40rem) {
   .feat__text { margin-bottom: var(--space-xl); }
-  .feat__shot img { aspect-ratio: 4 / 5; }
+  /* Captures recadrées pour le téléphone (m-shot-*) : entières, sans rognage. */
+  .feat__shot img { display: block; width: calc(100% - 2 * var(--gutter)); max-height: none; margin-inline: auto; aspect-ratio: auto; object-fit: contain; border-radius: var(--space-xs); -webkit-mask-image: none; mask-image: none; }
   .feat__duo { grid-template-columns: minmax(0, 1fr); margin-top: var(--space-xl); }
   .panel--tall > img { max-height: 22rem; }
   .feat__more { margin-top: var(--space-2xl); }

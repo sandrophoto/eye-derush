@@ -35,6 +35,7 @@
     }
   });
   const shots = [...document.querySelectorAll('[data-src-en]')].map((el) => ({ el, fr: el.getAttribute('src'), en: el.dataset.srcEn }));
+  const sources = [...document.querySelectorAll('source[data-srcset-en]')].map((el) => ({ el, fr: el.getAttribute('srcset'), en: el.dataset.srcsetEn }));
   const meta = {
     fr: { title: document.title, description: document.querySelector('meta[name="description"]').content },
     en: { title: 'Eye Derush understands your rushes, sorts them and finds them', description: 'Eye Derush remembers all your rushes on the Mac: what is said, what is seen. Even with the drives unplugged, whatever your editing software.' },
@@ -50,6 +51,7 @@
     });
     attrs.forEach((a) => a.el.setAttribute(a.target, a[lang]));
     shots.forEach((s) => s.el.setAttribute('src', s[lang]));
+    sources.forEach((s) => s.el.setAttribute('srcset', s[lang]));
     document.title = meta[lang].title;
     document.querySelector('meta[name="description"]').content = meta[lang].description;
     showQuery(document.querySelector('.query[aria-pressed="true"]'), false);
