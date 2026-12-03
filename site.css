@@ -147,7 +147,7 @@ h2 { font: 300 var(--text-section)/1.02 var(--font-display); letter-spacing: var
 
 /* Un panneau de l'app à sa taille réelle : feuille, volet, coup d'œil. */
 .panel { margin: 0; }
-.panel > img { border-radius: var(--radius-card); outline: 1px solid var(--color-edge); outline-offset: -1px; }
+.panel > img, .panel > picture > img { border-radius: var(--radius-card); outline: 1px solid var(--color-edge); outline-offset: -1px; }
 .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 440px)); gap: var(--gap-columns); align-items: start; }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); }
 .panel--next, .pair--next { margin-top: var(--space-2xl); }
@@ -567,8 +567,8 @@ a, button, input, [data-zoom] { -webkit-tap-highlight-color: transparent; }
 .feat__more-head p { color: var(--color-ink-2); }
 .feat__strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
 .feat__duo { display: grid; grid-template-columns: minmax(0, 34rem) auto; justify-content: end; align-items: start; gap: var(--gap-columns); margin-top: calc(-1 * min(12vw, 10rem)); position: relative; z-index: var(--z-raised); }
-.feat__duo .panel > img { box-shadow: 0 30px 80px oklch(0% 0 0 / 0.5); }
-.panel--tall > img { width: auto; max-height: 26rem; }
+.feat__duo .panel > img, .feat__duo .panel > picture > img { box-shadow: 0 30px 80px oklch(0% 0 0 / 0.5); }
+.panel--tall > img, .panel--tall > picture > img { width: auto; max-height: 26rem; }
 @media (max-width: 60rem) {
   .feat__text, .feat__more-head { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); }
   .feat__strip { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%; overflow-x: auto; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-snap-type: x mandatory; scrollbar-width: none; }
@@ -579,7 +579,8 @@ a, button, input, [data-zoom] { -webkit-tap-highlight-color: transparent; }
   /* Captures recadrées pour le téléphone (m-shot-*) : entières, sans rognage. */
   .feat__shot img { display: block; width: calc(100% - 2 * var(--gutter)); max-height: none; margin-inline: auto; aspect-ratio: auto; object-fit: contain; border-radius: var(--space-xs); -webkit-mask-image: none; mask-image: none; }
   .feat__duo { grid-template-columns: minmax(0, 1fr); margin-top: var(--space-xl); }
-  .panel--tall > img { max-height: 22rem; }
+  /* La liste des personnages, recadrée sur ses noms (m-shot-people-bar) : pleine largeur. */
+  .panel--tall > picture > img { width: 100%; max-height: none; }
   .feat__more { margin-top: var(--space-2xl); }
 }
 @media (prefers-reduced-motion: no-preference) {
