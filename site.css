@@ -6,6 +6,7 @@
   --muted: oklch(71% 0.017 55);
   --rule: oklch(34% 0.009 55);
   --edge: oklch(95% 0.012 62 / 0.1);
+  --shade: oklch(8% 0.005 55 / 0.7);
   --accent: oklch(72% 0.07 48);
   --accent-hover: oklch(78% 0.07 48);
   --on-accent: oklch(19% 0.012 55);
@@ -37,8 +38,7 @@ a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 
 .wrap { width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: var(--gutter); }
-section + section, #fonctions { margin-top: var(--section-gap); }
-#fonctions > section + section { margin-top: var(--section-gap); }
+#fonctions, #fonctions > * + * { margin-top: var(--section-gap); }
 section[id], .hero { scroll-margin-top: 24px; }
 
 .skip { position: absolute; left: 12px; top: -64px; padding: 8px 14px; background: var(--ink); color: var(--bg); border-radius: 8px; z-index: 2; }
@@ -65,16 +65,43 @@ section[id], .hero { scroll-margin-top: 24px; }
 .hero { padding-top: 48px; }
 .hero__cta { margin-top: 32px; }
 .hero .note { margin-top: 14px; }
-.hero figure { margin-top: 48px; }
+.hero .stage { margin-top: 48px; }
 
 /* Captures */
 figure a { display: block; }
 figure img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--edge); }
 figcaption { margin-top: 12px; font-size: 0.9375rem; color: var(--muted); }
-#fonctions section > :is(p, figure, .pair) + :is(figure, .pair) { margin-top: 40px; }
-#fonctions section > p + figure { margin-top: 40px; }
-.pair { margin-top: 40px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: start; }
+#fonctions section > * + :is(figure, .pair, .stage) { margin-top: 40px; }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: start; }
 @media (min-width: 720px) { .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Détails : un morceau de l'interface en grand, posé sur sa capture */
+.stage { position: relative; }
+/* Sur téléphone, les captures sont déjà recadrées sur ces détails : pas de doublon. */
+.detail { display: none; height: auto; border-radius: 8px; border: 1px solid var(--edge); box-shadow: 0 18px 40px -12px var(--shade); }
+@media (min-width: 720px) {
+  .detail { display: block; position: absolute; max-width: 44%; }
+  .detail--tl { left: -32px; top: 12%; }
+  .detail--tr { right: -32px; top: 10%; }
+  .detail--bl { left: -32px; bottom: 14%; }
+  .detail--br { right: -32px; bottom: 16%; }
+  .detail--bc { left: 50%; top: 40%; translate: -50% 0; }
+}
+
+/* Bandeaux : un plan en plein écran entre deux sections */
+.band { height: clamp(260px, 60vh, 860px); overflow: hidden; }
+@media (min-width: 720px) { .band { height: clamp(260px, 72vh, 860px); } }
+.band img { width: 100%; height: 130%; object-fit: cover; }
+
+/* Parallaxe : les plans défilent plus lentement que la page, les détails plus vite. Sans support ou mouvement réduit, tout reste en place. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .band img { animation: band-drift linear both; animation-timeline: view(); }
+    @media (min-width: 720px) { .detail { animation: detail-lift linear both; animation-timeline: view(); } }
+  }
+}
+@keyframes band-drift { from { transform: translateY(-23%); } to { transform: translateY(0); } }
+@keyframes detail-lift { from { transform: translateY(64px); } to { transform: translateY(-64px); } }
 
 /* Privé ou Précis */
 .cols { margin-top: 40px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; }
